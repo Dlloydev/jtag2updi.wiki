@@ -4,7 +4,9 @@ The [Source Code](https://github.com/Dlloydev/jtag2updi) was cloned from https:/
 
 #### What are HV UPDI Programmers?
 
-The tinyAVR® 0 series and 1-series are programmed through the Unified Program and Debug Interface (UPDI) that uses the UPDI/reset pin. Since pin is multi-functional and high voltage tolerant, if configured as Reset would require a 12V enable sequence on the pin to place it in UPDI mode and allow programming. If configured as an output, a strict enable sequence is required to protect the pin.
+The tinyAVR® 0 series and 1-series are programmed through the Unified Program and Debug Interface (UPDI) that uses the UPDI/reset pin. Since pin is multi-functional and high voltage tolerant, if configured as Reset would require a 12V enable sequence on the pin to place it in UPDI mode and allow programming. If configured as an output, a strict enable sequence just after a power on reset (POR) is required to protect the pin.
+
+![](images/updi_enable_sequence.png)
 
 The HV UPDI programmers (here) are open source hardware designed to work with tinyAVR® [0-series](https://www.microchip.com/design-centers/8-bit/avr-mcus/device-selection/attiny1607) and [1-series](https://www.microchip.com/design-centers/8-bit/avr-mcus/device-selection/attiny3217) MCUs,  [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore) and the [Arduino IDE](https://www.arduino.cc/en/Main/Software). Low cost and easy to use without interfering with the normal workflow in the Arduino IDE. The Arduino Serial Monitor is used as normal for debugging sketches and more.
 
@@ -28,4 +30,4 @@ Small HV UPDI programmer in a USB enclosure, using an ATtiny1604 for the program
 
 Smaller HV UPDI programmer PCB, using an ATtiny1604 for the programmer MCU, CH330N for serial, even lower cost
 
-*... in my mind*
+*... still in my mind*
