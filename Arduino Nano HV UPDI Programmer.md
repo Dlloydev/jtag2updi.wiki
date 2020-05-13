@@ -1,7 +1,5 @@
 
 
-# Arduino Nano HV UPDI Programmer
-
 ## Introduction
 
 The tinyAVR® 0 series and 1-series are programmed through the Unified Program and Debug Interface (UPDI) that uses the UPDI/reset pin on the target (ATtiny). If the target MCU doesn't have a bootloader, a UPDI programmer would be required to upload the sketches. If the UPDI pin is configured as Reset, a HV Programmer would be needed to provide a 12V pulse that temporarily enables UPDI mode (until the next POR). If the UPDI pin is configured as GPIO, then a power cycle followed by a 12V pulse is required. This will also temporarily enable UPDI mode until the next POR which reloads the original (or re-programmed) fuse settings.
