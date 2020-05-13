@@ -14,9 +14,9 @@ At the time of writing, there doesn't exist dedicated HV UPDI programming hardwa
 
 ### Options:
 
-#### 1.  [Building your own HV UPDI programmer]()
+#### 1.  [Building your own HV UPDI programmer](https://github.com/Dlloydev/jtag2updi/wiki/Arduino-Nano-HV-UPDI-Programmer)
 
-![](../jtag2updi/Protocol.png)
+![](images/Protocol.png)
 
 #### 2.  tinyProgHV
 
