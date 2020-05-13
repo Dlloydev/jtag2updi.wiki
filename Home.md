@@ -12,7 +12,7 @@ The HV UPDI programmers (here) are open source hardware designed to work with ti
 
 #### What makes this special?
 
-At the time of writing, there doesn't exist dedicated HV UPDI programming hardware designed for these tinyAVRs while using the Arduino IDE.  This opens up possibilities for utilizing this pin in your design for other purposes, while alleviating the fear of getting locked out from the MCU.
+At the time of writing, there doesn't exist dedicated HV UPDI programming hardware designed for these tinyAVRs while using the Arduino IDE.  This type of programmer will open up possibilities for utilizing the UPDI/Reset/GPIO pin in your design for various purposes, while alleviating the fear of getting locked out from the MCU.
 
 ### Options:
 
