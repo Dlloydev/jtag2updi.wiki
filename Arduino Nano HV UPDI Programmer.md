@@ -24,7 +24,7 @@ This HV programmer will allow using the additional configuration settings for th
 
 ### Schematic
 
-![](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/Nano HV Programmer Schematic.png)
+![](images/Nano_HV_Programmer_Schematic.png)
 
 
 ### Building your Programmer
