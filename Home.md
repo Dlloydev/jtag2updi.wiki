@@ -2,7 +2,7 @@
 
 The [Source Code](https://github.com/Dlloydev/jtag2updi) was cloned from https://github.com/ElTangas/jtag2updi, then updated to add some new features for HV programming using the Arduino IDE. Some initial development experiences have been noted [here](https://forum.arduino.cc/index.php?topic=669577.0).
 
-#### What is HV UPDI Programmers?
+#### What are HV UPDI Programmers?
 
 The tinyAVR® 0 series and 1-series are programmed through the Unified Program and Debug Interface (UPDI) that uses the UPDI/reset pin. Since pin is multi-functional and high voltage tolerant, if configured as Reset would require a 12V enable sequence on the pin to place it in UPDI mode and allow programming. If configured as an output, a strict enable sequence is required to protect the pin.
 
