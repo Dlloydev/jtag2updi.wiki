@@ -35,13 +35,20 @@ This HV programmer will allow using the additional configuration settings for th
 
 2. Install [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore/blob/master/Installation.md)
 
-3. Install the[jtag2updi firmware](https://github.com/Dlloydev/jtag2updi) .
+3. Install the [jtag2updi firmware](https://github.com/Dlloydev/jtag2updi) .
+   
    ●  Click on the green "Clone or download" button, then select "Download ZIP".
+   
    ●  Unzip this file in a folder on your PC, then load the sketch "jtag2.updi.ino" into the Arduino IDE.
+   
    ●  From the IDE, select Tools > Board > "Arduino Nano". 
+   
    ●  Then select Tools > Port > (serial port used by the Nano).
+   
    ●  Then select  Sketch > Upload. 
+   
 4. Connect the 4.7μF capacitor to the Nano's reset pin. This will disable the auto-reset circuit and allow the Nano to function as a programmer.
+
 5. From the IDE, select Tools > Programmer > "jtag2updi (megaTinyCore)". 
 
 You can now use the Nano HV programmer to burn "bootloader" or to "upload using programmer" from the Arduino IDE.  Make sure to choose the appropriate board, chip and other settings for the tinyAVR® target.

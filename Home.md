@@ -21,9 +21,11 @@ At the time of writing, there doesn't exist dedicated HV UPDI programming hardwa
 #### 2.  tinyProgHV
 
 Small HV UPDI programmer in a USB enclosure, using an ATtiny1604 for the programmer MCU
+
 *... in development*
 
 #### 3.  tinyProgHV-LC
 
 Smaller HV UPDI programmer PCB, using an ATtiny1604 for the programmer MCU, CH330N for serial, even lower cost
+
 *... in my mind*
