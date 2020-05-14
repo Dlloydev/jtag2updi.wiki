@@ -6,8 +6,10 @@ The tinyAVR® 0 series and 1-series are programmed through the Unified Program a
 
 This HV programmer will allow using the additional configuration settings for the UPDI pin without the fear of getting locked out from the MCU. Your application could use this pin for other purposes, but make sure to disconnect any load on the UPDI pin prior to programming. 
 
+![](images/NanoHVprog.jpg)
 
-### **Bill of Material**
+
+### **Bill of Materials**
 
 | Item | Qty  | Part Number or Value | Description                         |
 | ---- | ---- | -------------------- | ----------------------------------- |
@@ -27,13 +29,13 @@ This HV programmer will allow using the additional configuration settings for th
 ![](images/Nano_HV_Programmer_Schematic.png)
 
 
-### Building your Programmer
+### Building your HV Programmer
 
 1. Connect the Hardware (everything except the 4.7μF capacitor on the reset pin)
 
 2. Install [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore/blob/master/Installation.md)
 
-3. Install the [jtag2updi firmware](https://github.com/Dlloydev/jtag2updi) .
+3. Install the [HV Programmer Firmware](https://github.com/Dlloydev/jtag2updi) 
    
    ●  Click on the green "Clone or download" button, then select "Download ZIP".
    
@@ -72,7 +74,7 @@ On startup, the OVL sense analog input (A6) will be checked. If the voltage on A
 
 **UPDI Mode:**
 
-This mode would be used when the UPDI pin is configured as UPDI or for any device that isn't HV tolerant.  
+This mode would be used when the UPDI pin is configured as UPDI or for any target device that isn't HV tolerant.  
 
 **HV Mode:**
 
