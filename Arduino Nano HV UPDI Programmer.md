@@ -29,7 +29,7 @@ This HV programmer will allow using the additional configuration settings for th
 ![](images/Nano_HV_Programmer_Schematic.png)
 
 
-### Building your HV Programmer
+### Assembly and Setup
 
 1. Connect the Hardware (everything except the 4.7μF capacitor on the reset pin)
 
