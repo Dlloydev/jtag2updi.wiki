@@ -26,6 +26,6 @@ Small HV UPDI programmer in a USB enclosure, programmer MCU is ATtiny1604
 
 ### 3.  tinyProgHV-LC
 
-Smaller HV UPDI programmer PCB, programmer MCU is ATtiny1604, serial CH330N, lower cost
+Smaller HV UPDI programmer PCB, programmer MCU is ATtiny1604, serial CH340N, lower cost
 
 *Future development ...*
