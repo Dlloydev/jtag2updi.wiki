@@ -1,10 +1,8 @@
 ## HV UPDI Programmers for tinyAVR® 0-1 series MCUs and Arduino
 
-The [Source Code](https://github.com/Dlloydev/jtag2updi) was cloned from https://github.com/ElTangas/jtag2updi, then updated to add some new features for HV programming using the Arduino IDE. Some initial development experiences have been noted [here](https://forum.arduino.cc/index.php?topic=669577.0).
-
 ### What are HV UPDI Programmers?
 
-The tinyAVR® 0 series and 1-series are programmed through the Unified Program and Debug Interface (UPDI) that uses the UPDI/reset pin. Since pin is multi-functional and high voltage tolerant, if configured as Reset would require a 12V enable sequence on the pin to place it in UPDI mode and allow programming. If configured as an output, a strict enable sequence just after a power on reset (POR) is required to protect the pin.
+The tinyAVR® 0 series and 1-series are programmed through the Unified Program and Debug Interface (UPDI) that uses the UPDI/reset pin. Since pin is multi-functional and high voltage tolerant, if configured as Reset would require a 12V enable sequence on the pin to place it in UPDI mode and allow programming. If configured as an output, a strict enable sequence is required within 8.8ms after a power on reset (POR). Within this time, the pin will not yet be configured by the fuse setting and will accept the HV pulse.
 
 ![](images/updi_enable_sequence.png)
 
@@ -20,12 +18,12 @@ At the time of writing, there doesn't exist dedicated HV UPDI programming hardwa
 
 ### 2.  tinyProgHV
 
-Small HV UPDI programmer in a USB enclosure, programmer MCU is ATtiny1604  
+Small HV UPDI programmer in a USB enclosure, programmer MCU is tinyAVR 0-series  
 
 *In development ...*
 
 ### 3.  tinyProgHV-LC
 
-Smaller HV UPDI programmer PCB, programmer MCU is ATtiny1604, serial CH340N, lower cost
+Smaller HV UPDI programmer PCB, programmer MCU is  tinyAVR 0-series, serial CH340N, lower cost
 
 *Future development ...*

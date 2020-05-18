@@ -66,7 +66,7 @@ You can now use the Nano HV programmer to burn "bootloader" or to "upload using 
 
 **Status Led Operation:**
 
-Changed from indicating when in programming mode to indicating when in communication mode - remains ON if communication fails (press reset to clear). Also, on startup, will indicate overload status by blinking at 4Hz if current overload was detected (press reset to clear).
+Red and yellow LEDs are ON when in programming mode.  On startup, the yellow LED will indicate overload status.
 
 **OVL Sense:**
 
