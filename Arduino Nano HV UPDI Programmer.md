@@ -47,7 +47,7 @@ This HV programmer will allow using the additional configuration settings for th
    
    ●  Then select  Sketch > Upload. 
    
-4. Connect the 4.7μF capacitor to the Nano's reset pin. This will disable the auto-reset circuit and allow the Nano to function as a programmer.
+4. Connect the 4.7μF capacitor to the Nano's reset pin. This will disable the auto-reset circuit and protect the firmware from being overwritten.
 
 5. From the IDE, select Tools > Programmer > "jtag2updi (megaTinyCore)". 
 
