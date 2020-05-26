@@ -6,7 +6,7 @@ The tinyAVR® 0 series and 1-series are programmed through the Unified Program a
 
 This HV programmer will allow using the additional configuration settings for the UPDI pin without the fear of getting locked out from the MCU. Your application could use this pin for other purposes, but make sure to disconnect any load on the UPDI pin prior to programming. 
 
-![](images/NanoHVprog.jpg)
+![![alt text](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoHVprog.jpg "Click to enlarge image")](images/NanoHVprog.jpg)
 
 
 ### **Bill of Materials**
@@ -26,7 +26,7 @@ This HV programmer will allow using the additional configuration settings for th
 
 ### Schematic
 
-![](images/Nano_HV_Programmer_Schematic.png)
+![![alt text](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/Nano_HV_Programmer_Schematic.png "Click to enlarge image")](images/Nano_HV_Programmer_Schematic.png)
 
 
 ### Assembly and Setup
