@@ -2,9 +2,7 @@
 
 ## Introduction
 
-The tinyAVR® 0 series and 1-series are programmed through the Unified Program and Debug Interface (UPDI) that uses the UPDI/reset pin on the target (ATtiny). If the target MCU doesn't have a bootloader, a UPDI programmer would be required to upload the sketches. If the UPDI pin is configured as Reset, a HV Programmer would be needed to provide a 12V pulse that temporarily enables UPDI mode (until the next POR). If the UPDI pin is configured as GPIO, then a power cycle followed by a 12V pulse is required. This will also temporarily enable UPDI mode until the next POR which reloads the original (or re-programmed) fuse settings.
-
-This HV programmer will allow using the additional configuration settings for the UPDI pin without the fear of getting locked out from the MCU.
+This HV programmer will allow using the additional configuration settings for the UPDI pin without the fear of getting locked out from the MCU. This programmer has 3 programming modes: UPDI, HV or PCHV (described below). The desired mode can be selected by switch or jumper.
 
 [![Click to enlarge](images/NanoHVprog.jpg)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoHVprog.jpg)
 
@@ -16,7 +14,7 @@ This HV programmer will allow using the additional configuration settings for th
 | 1    | 1    | ---                  | Solderless Breadboard               |
 | 2    | 1    | A000005              | Arduino Nano (or UNO or Pro Mini)   |
 | 3    | 1    | LTC1262CN8           | 5V to 12V Converter, 30mA           |
-| 4    | 1    | SFH615A-3            | Optoisolator, 100-200% CTR          |
+| 4    | 1    | SFH615A-3            | Opto-isolator, 100-200% CTR         |
 | 5    | 1    | 1N5817               | Schottky Diode, 20V, 1A             |
 | 6    | 1    | 470Ω                 | Resistor                            |
 | 7    | 1    | 1KΩ                  | Resistor                            |
