@@ -4,7 +4,7 @@
 
 The tinyAVR® 0 series and 1-series are programmed through the Unified Program and Debug Interface (UPDI) that uses the UPDI/reset pin on the target (ATtiny). If the target MCU doesn't have a bootloader, a UPDI programmer would be required to upload the sketches. If the UPDI pin is configured as Reset, a HV Programmer would be needed to provide a 12V pulse that temporarily enables UPDI mode (until the next POR). If the UPDI pin is configured as GPIO, then a power cycle followed by a 12V pulse is required. This will also temporarily enable UPDI mode until the next POR which reloads the original (or re-programmed) fuse settings.
 
-This HV programmer will allow using the additional configuration settings for the UPDI pin without the fear of getting locked out from the MCU. Your application could use this pin for other purposes, but make sure to disconnect any load on the UPDI pin prior to programming. 
+This HV programmer will allow using the additional configuration settings for the UPDI pin without the fear of getting locked out from the MCU.
 
 [![Click to enlarge](images/NanoHVprog.jpg)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoHVprog.jpg)
 
@@ -21,7 +21,7 @@ This HV programmer will allow using the additional configuration settings for th
 | 6    | 1    | 470Ω                 | Resistor                            |
 | 7    | 1    | 1KΩ                  | Resistor                            |
 | 8    | 2    | 0.22μF               | Capacitor                           |
-| 9    | 2    | 4.7μF                | Capacitor                           |
+| 9    | 2    | 4.7μF - 10μF         | Capacitor                           |
 | 10   | 1    | SP3T Switch          | Mode selector (can use jumper wire) |
 
 ### Schematic
@@ -31,7 +31,7 @@ This HV programmer will allow using the additional configuration settings for th
 
 ### Assembly and Setup
 
-1. Connect the Hardware (everything except the 4.7μF capacitor on the reset pin)
+1. Connect the Hardware (everything except the 4.7μF - 10μF capacitor on the reset pin)
 
 2. Install [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore/blob/master/Installation.md)
 
@@ -47,11 +47,11 @@ This HV programmer will allow using the additional configuration settings for th
    
    ●  Then select  Sketch > Upload. 
    
-4. Connect the 4.7μF capacitor to the Nano's reset pin. This will disable the auto-reset circuit and protect the firmware from being overwritten.
+4. Connect the 4.7μF - 10μF capacitor to the Nano's reset pin. This will disable the auto-reset circuit and write-protect the firmware in case the user inadvertently selects Sketch "Upload" instead of Sketch "Upload Using Programmer".
 
 5. From the IDE, select Tools > Programmer > "jtag2updi (megaTinyCore)". 
 
-You can now use the Nano HV programmer to burn "bootloader" or to "upload using programmer" from the Arduino IDE.  Make sure to choose the appropriate board, chip and other settings for the tinyAVR® target.
+You can now use the Nano HV programmer to "Burn Bootloader" or to "Upload Using Programmer" from the Arduino IDE.  Make sure to choose the appropriate board, chip and port setting target.
 
 ### Functional Description
 
@@ -82,7 +82,7 @@ This mode applies the 12V UPDI enable sequence (HV pulse) at the start of the pr
 
 **PCHV Mode:**
 
-Power Cycle High Voltage mode (PCHV) will initiate a power cycle and HV pulse at the start of the programming sequence. At the end of the sequence, a second power cycle will occur which causes any new fuse setting to take effect. The power cycle OFF duration has been set to 10ms. This mode would be used when the UPDI/Reset pin is configured as Reset or GPIO.
+Power Cycle High Voltage mode (PCHV) will initiate a power cycle and HV pulse at the start of the programming sequence. At the end of the sequence, a second power cycle will occur which causes any new fuse setting to take effect. The power cycle OFF duration has been set to 10ms. This mode would be used when the UPDI/Reset pin is configured as Reset or as GPIO.
 
 **Hardware Status:**
 
