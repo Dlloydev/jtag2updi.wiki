@@ -63,7 +63,7 @@ You can now use the Nano HV programmer to "Burn Bootloader" or to "Upload Using 
 
 **Status Led Operation:**
 
-Red and yellow LEDs are ON when in programming mode.  On startup, the yellow LED will indicate overload status.
+Red and yellow LEDs are ON when in programming mode.  On startup, the yellow LED will indicate overload status. When the programming mode is set to HV or PCHV, a bright blue LED will flash to show the HV pulse during programming.
 
 **OVL Sense:**
 
