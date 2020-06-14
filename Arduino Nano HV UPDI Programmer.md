@@ -2,36 +2,37 @@
 
 ## Introduction
 
-This HV programmer will allow using the additional configuration settings for the UPDI pin without the fear of getting locked out from the MCU. This programmer has 3 programming modes: UPDI, HV or PCHV (described below). The desired mode can be selected by switch or jumper.
+The Nano HV UPDI programmer will allow using the additional configuration settings for the UPDI pin without the fear of getting locked out from the MCU. There are 3 programming modes: UPDI, HV or PCHV (described below).  The PCB is designed to fit in an optional Hammond 1551USB3 enclosure with modified cutout at each end.
 
-[![Click to enlarge](images/NanoHVprog.jpg)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoHVprog.jpg)
+[![Click to enlarge](images/NanoProgTop.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProgTop.png)
 
 
 ### **Bill of Materials**
 
-| Item | Qty  | Part Number or Value | Description                         |
-| ---- | ---- | -------------------- | ----------------------------------- |
-| 1    | 1    | ---                  | Solderless Breadboard               |
-| 2    | 1    | A000005              | Arduino Nano (or UNO or Pro Mini)   |
-| 3    | 1    | LTC1262CN8           | 5V to 12V Converter, 30mA           |
-| 4    | 1    | SFH615A-3            | Opto-isolator, 100-200% CTR         |
-| 5    | 1    | 1N5817               | Schottky Diode, 20V, 1A             |
-| 6    | 1    | 470Ω                 | Resistor                            |
-| 7    | 1    | 1KΩ                  | Resistor                            |
-| 8    | 2    | 0.22μF               | Capacitor                           |
-| 9    | 2    | 4.7μF - 10μF         | Capacitor                           |
-| 10   | 1    | SP3T Switch          | Mode selector (can use jumper wire) |
+| Item | Qty  | Reference      | Part Number                                                  | Description                                                  |
+| ---- | ---- | -------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| 1    | 1    | ---            | ---                                                          | [PCB design OSHPARK](https://oshpark.com/shared_projects/D0hdvnpr) |
+| 2    | 1    | ---            | [1551USB3CLR](http://www.hammondmfg.com/pdf2/1551USB3.pdf)   | Optional USB Enclosure (requires modified cutouts)           |
+| 3    | 2    | D1, D2         | [SDM03MT40-7-F](https://www.diodes.com/assets/Datasheets/ds30372.pdf) | DIODE ARRAY SCHOTTKY 40V SOT26                               |
+| 4    | 1    | D3             | [MM3Z12VST1G](http://www.onsemi.com/pub/Collateral/MM3Z2V4ST1-D.PDF) | DIODE ZENER 12V 300MW SOD323                                 |
+| 5    | 1    | LED1           | [150080BS75000](https://katalog.we-online.com/led/datasheet/150080BS75000.pdf) | LED BLUE CLEAR 0805 SMD                                      |
+| 6    | 1    | R4             | [RC0805JR-0710KL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 10K OHM 5% 1/8W 0805                                 |
+| 7    | 2    | R2, R3         | [RC0805JR-071KL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 1K OHM 5% 1/8W 0805                                  |
+| 8    | 1    | R1             | [RC0805JR-07100RL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 100 OHM 5% 1/8W 0805                                 |
+| 9    | 4    | C1, C2, C3, C4 | [CL21B104KBFNNNG](https://www.samsungsem.com/kr/support/product-search/mlcc/CL21B224KBFNNNG.jsp) | CAP CER 0.22UF 50V X7R 0805                                  |
+| 10   | 1    | Q1             | [NX3020NAK,215](https://assets.nexperia.com/documents/data-sheet/NX3020NAK.pdf) | MOSFET NX3020NAK/TO-236AB                                    |
+| 11   | 1    | J1             | ---                                                          | Pin strip male header, 2.54mm, 3-position, BLACK             |
+| 12   | 1    | J2             | ---                                                          | Pin strip male header, 2.54mm, 3-position, RED               |
+| 13   | 2    | P1, P2         | ---                                                          | Optional receptacle connector, 2.54mm, 15-position           |
 
 ### Schematic
 
-[![Click to enlarge](images/Nano_HV_Programmer_Schematic.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/Nano_HV_Programmer_Schematic.png)
+[![Click to enlarge](images/NanoProgSch.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProgSch.png)
 
 
 ### Assembly and Setup
 
-1. Connect the Hardware (everything except the 4.7μF - 10μF capacitor on the reset pin)
-
-2. Install [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore/blob/master/Installation.md)
+1. Install [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore/blob/master/Installation.md)
 
 3. Install the [HV Programmer Firmware](https://github.com/Dlloydev/jtag2updi) 
    
@@ -45,8 +46,6 @@ This HV programmer will allow using the additional configuration settings for th
    
    ●  Then select  Sketch > Upload. 
    
-4. Connect the 4.7μF - 10μF capacitor to the Nano's reset pin. This will disable the auto-reset circuit and write-protect the firmware in case the user inadvertently selects Sketch "Upload" instead of Sketch "Upload Using Programmer".
-
 5. From the IDE, select Tools > Programmer > "jtag2updi (megaTinyCore)". 
 
 You can now use the Nano HV programmer to "Burn Bootloader" or to "Upload Using Programmer" from the Arduino IDE.  Make sure to choose the appropriate board, chip and port setting target.
@@ -56,11 +55,11 @@ You can now use the Nano HV programmer to "Burn Bootloader" or to "Upload Using 
 
 **Programmer Mode Selection:**
 
-| A7 Switch | Prog Mode | PA0 Configurations | HV Pulse | Power Cycle |
-| --------- | --------- | ------------------ | -------- | ----------- |
-| GND       | OFF       | UPDI               | NO       | NO          |
-| 3.3V      | HV        | UPDI, RESET        | YES      | NO          |
-| 5V        | PCHV      | UPDI, RESET, GPIO  | YES      | YES         |
+| Jumper J1        | Prog Mode | PA0 Configurations | HV Pulse | Power Cycle |
+| ---------------- | --------- | ------------------ | -------- | ----------- |
+| no jumper        | UPDI      | UPDI               | NO       | NO          |
+| pins 2-3 shorted | HV        | UPDI, RESET        | YES      | NO          |
+| pins 1-2 shorted | PCHV      | UPDI, RESET, GPIO  | YES      | YES         |
 
 **Status Led Operation:**
 
@@ -84,4 +83,8 @@ Power Cycle High Voltage mode (PCHV) will initiate a power cycle and HV pulse at
 
 **Hardware Status:**
 
-No known issues. 
+This PCB version is on order (untested). 
+
+![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/1f29d84429778bab5dde26307365f9ea.png)
+
+![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/aa89e15f4742c89ac69cf8d359b33372.png)

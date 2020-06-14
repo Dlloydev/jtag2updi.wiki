@@ -12,16 +12,6 @@ At the time of writing, there doesn't exist dedicated HV UPDI programming hardwa
 
 ## Options:
 
-### 1.  [Building your own Arduino HV UPDI programmer](https://github.com/Dlloydev/jtag2updi/wiki/Arduino-Nano-HV-UPDI-Programmer)
+## 1.  [Arduino Nano HV UPDI programmer](https://github.com/Dlloydev/jtag2updi/wiki/Arduino-Nano-HV-UPDI-Programmer)
 
-### 2.  tinyProgHV
-
-Small HV UPDI programmer in a USB enclosure, programmer MCU is tinyAVR 0-series  
-
-*In development ...*
-
-### 3.  tinyProgHV-LC
-
-Smaller HV UPDI programmer PCB, programmer MCU is  tinyAVR 0-series, serial CH340N, lower cost
-
-*Future development ...*
+## 2.  [DIY HV UPDI programmer](https://github.com/Dlloydev/jtag2updi/wiki/DIY-HV-UPDI-Programmer)
