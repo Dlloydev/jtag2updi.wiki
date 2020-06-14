@@ -55,7 +55,7 @@ You can now use the Nano HV programmer to "Burn Bootloader" or to "Upload Using 
 
 **Programmer Mode Selection:**
 
-| Jumper J1        | Prog Mode | PA0 Configurations | HV Pulse | Power Cycle |
+| Jumper J2        | Prog Mode | PA0 Configurations | HV Pulse | Power Cycle |
 | ---------------- | --------- | ------------------ | -------- | ----------- |
 | no jumper        | UPDI      | UPDI               | NO       | NO          |
 | pins 2-3 shorted | HV        | UPDI, RESET        | YES      | NO          |
