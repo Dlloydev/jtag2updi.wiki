@@ -19,7 +19,7 @@ The Nano HV UPDI programmer will allow using the additional configuration settin
 | 6    | 1    | R4             | [RC0805JR-0710KL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 10K OHM 5% 1/8W 0805                                 |
 | 7    | 2    | R2, R3         | [RC0805JR-071KL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 1K OHM 5% 1/8W 0805                                  |
 | 8    | 1    | R1             | [RC0805JR-07100RL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 100 OHM 5% 1/8W 0805                                 |
-| 9    | 4    | C1, C2, C3, C4 | [CL21B104KBFNNNG](https://www.samsungsem.com/kr/support/product-search/mlcc/CL21B224KBFNNNG.jsp) | CAP CER 0.22UF 50V X7R 0805                                  |
+| 9    | 4    | C1, C2, C3, C4 | [CL21B104KBFNNNG](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 0.22UF 50V X7R 0805                                  |
 | 10   | 1    | Q1             | [NX3020NAK,215](https://assets.nexperia.com/documents/data-sheet/NX3020NAK.pdf) | MOSFET NX3020NAK/TO-236AB                                    |
 | 11   | 1    | J1             | ---                                                          | Pin strip male header, 2.54mm, 3-position, BLACK             |
 | 12   | 1    | J2             | ---                                                          | Pin strip male header, 2.54mm, 3-position, RED               |
