@@ -19,11 +19,13 @@ The Nano HV UPDI programmer will allow using the additional configuration settin
 | 6    | 1    | R4             | [RC0805JR-0710KL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 10K OHM 5% 1/8W 0805                                 |
 | 7    | 2    | R2, R3         | [RC0805JR-071KL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 1K OHM 5% 1/8W 0805                                  |
 | 8    | 1    | R1             | [RC0805JR-07100RL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 100 OHM 5% 1/8W 0805                                 |
-| 9    | 4    | C1, C2, C3, C4 | [CL21B104KBFNNNG](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 0.22UF 50V X7R 0805                                  |
-| 10   | 1    | Q1             | [NX3020NAK,215](https://assets.nexperia.com/documents/data-sheet/NX3020NAK.pdf) | MOSFET NX3020NAK/TO-236AB                                    |
-| 11   | 1    | J1             | ---                                                          | Pin strip male header, 2.54mm, 3-position, BLACK             |
-| 12   | 1    | J2             | ---                                                          | Pin strip male header, 2.54mm, 3-position, RED               |
-| 13   | 2    | P1, P2         | ---                                                          | Optional receptacle connector, 2.54mm, 15-position           |
+| 9    | 4    | C1, C2, C3, C4 | [CL21B104KBFNNNG](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 0.1UF 50V X7R 0805                                   |
+| 10   |      | C5             | [CL21A475KAQNNNE](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 4.7UF 25V X5R 0805                                   |
+| 11   | 1    | Q1             | [NX3020NAK,215](https://assets.nexperia.com/documents/data-sheet/NX3020NAK.pdf) | MOSFET NX3020NAK/TO-236AB                                    |
+| 12   | 1    | J1             | ---                                                          | Pin strip male header, 2.54mm, 3-position, BLACK             |
+| 13   | 1    | J2             | ---                                                          | Pin strip male header, 2.54mm, 3-position, RED               |
+| 14   | 1    | J3             | ---                                                          | Pin strip male header, 2.54mm, 2-position, BLACK             |
+| 15   | 2    | P1, P2         | ---                                                          | Optional receptacle connector, 2.54mm, 15-position           |
 
 ### Schematic
 
@@ -80,6 +82,10 @@ This mode applies the 12V UPDI enable sequence (HV pulse) at the start of the pr
 **PCHV Mode:**
 
 Power Cycle High Voltage mode (PCHV) will initiate a power cycle and HV pulse at the start of the programming sequence. At the end of the sequence, a second power cycle will occur which causes any new fuse setting to take effect. The power cycle OFF duration has been set to 10ms. This mode would be used when the UPDI/Reset pin is configured as Reset or as GPIO.
+
+**Write Protect (WP):**
+
+With jumper installed, the auto reset circuit of the programmer is disabled. This protects against accidental overwriting of the firmware and also ensures quick programming sessions by eliminating extra bootloader delays that would be caused by triggering the reset. When updating the firmware, remove the jumper first.
 
 **Hardware Status:**
 
