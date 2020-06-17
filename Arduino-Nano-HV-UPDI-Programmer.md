@@ -87,10 +87,8 @@ Power Cycle High Voltage mode (PCHV) will initiate a power cycle and HV pulse at
 
 With jumper installed, the auto reset circuit of the programmer is disabled. This protects against accidental overwriting of the firmware and also ensures quick programming sessions by eliminating extra bootloader delays that would be caused by triggering the reset. When updating the firmware, remove the jumper first.
 
-**Hardware Status:**
 
-This PCB version is on order (untested). 
 
-![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/1f29d84429778bab5dde26307365f9ea.png)
+![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/e938b6b81d53ebeca06632170bd55a1f.png)
 
-![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/aa89e15f4742c89ac69cf8d359b33372.png)
+![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/0b75c7ce6f417d55fe6fc64eb40d858b.png)
