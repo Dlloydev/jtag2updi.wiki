@@ -41,11 +41,15 @@ The Nano HV UPDI programmer will allow using the additional configuration settin
    
    ●  Unzip this file in a folder on your PC, then load the sketch "jtag2.updi.ino" into the Arduino IDE.
    
+   ●  Remove the Write Protect jumper from the programmer.
+   
    ●  From the IDE, select Tools > Board > "Arduino Nano".
    
    ●  Then select Tools > Port > (serial port used by the Nano).
    
    ●  Then select  Sketch > Upload. 
+   
+   ●  Install the Write Protect jumper.
    
 5. From the IDE, select Tools > Programmer > "jtag2updi (megaTinyCore)". 
 
@@ -88,6 +92,6 @@ With jumper installed, the auto reset circuit of the programmer is disabled. Thi
 
 
 
-![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/e938b6b81d53ebeca06632170bd55a1f.png)
+[![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/e938b6b81d53ebeca06632170bd55a1f.png)](https://oshpark.com/shared_projects/4YAyY5Ub)
 
-![](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/0b75c7ce6f417d55fe6fc64eb40d858b.png)
+[![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/0b75c7ce6f417d55fe6fc64eb40d858b.png)](https://oshpark.com/shared_projects/4YAyY5Ub)
