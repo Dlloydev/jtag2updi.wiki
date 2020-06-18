@@ -11,7 +11,7 @@ The Nano HV UPDI programmer will allow using the additional configuration settin
 
 | Item | Qty  | Reference      | Part Number                                                  | Description                                                  |
 | ---- | ---- | -------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| 1    | 1    | ---            | ---                                                          | [PCB design OSHPARK](https://oshpark.com/shared_projects/D0hdvnpr) |
+| 1    | 1    | ---            | ---                                                          | [PCB design OSHPARK](https://oshpark.com/shared_projects/4YAyY5Ub) |
 | 2    | 1    | ---            | [1551USB3CLR](http://www.hammondmfg.com/pdf2/1551USB3.pdf)   | Optional USB Enclosure (requires modified cutouts)           |
 | 3    | 2    | D1, D2         | [SDM03MT40-7-F](https://www.diodes.com/assets/Datasheets/ds30372.pdf) | DIODE ARRAY SCHOTTKY 40V SOT26                               |
 | 4    | 1    | D3             | [MM3Z12VST1G](http://www.onsemi.com/pub/Collateral/MM3Z2V4ST1-D.PDF) | DIODE ZENER 12V 300MW SOD323                                 |
@@ -25,7 +25,6 @@ The Nano HV UPDI programmer will allow using the additional configuration settin
 | 12   | 1    | J1             | ---                                                          | Pin strip male header, 2.54mm, 3-position, BLACK             |
 | 13   | 1    | J2             | ---                                                          | Pin strip male header, 2.54mm, 3-position, RED               |
 | 14   | 1    | J3             | ---                                                          | Pin strip male header, 2.54mm, 2-position, BLACK             |
-| 15   | 2    | P1, P2         | ---                                                          | Optional receptacle connector, 2.54mm, 15-position           |
 
 ### Schematic
 
@@ -42,7 +41,7 @@ The Nano HV UPDI programmer will allow using the additional configuration settin
    
    ●  Unzip this file in a folder on your PC, then load the sketch "jtag2.updi.ino" into the Arduino IDE.
    
-   ●  From the IDE, select Tools > Board > "Arduino Nano". 
+   ●  From the IDE, select Tools > Board > "Arduino Nano".
    
    ●  Then select Tools > Port > (serial port used by the Nano).
    
