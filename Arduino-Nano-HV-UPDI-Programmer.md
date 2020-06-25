@@ -92,6 +92,6 @@ With jumper installed, the auto reset circuit of the programmer is disabled. Thi
 
 
 
-[![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/82fa894ad600b52cbedea52b210728b2.png)](https://oshpark.com/shared_projects/4YAyY5Ub)
+[![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/82fa894ad600b52cbedea52b210728b2.png)](https://oshpark.com/shared_projects/2yeizrXW)
 
-[![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/e7d9aa4731838a4c3f8ad57d435d81e0.png)](https://oshpark.com/shared_projects/4YAyY5Ub)
+[![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/e7d9aa4731838a4c3f8ad57d435d81e0.png)](https://oshpark.com/shared_projects/2yeizrXW)
