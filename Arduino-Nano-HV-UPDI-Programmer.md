@@ -90,6 +90,12 @@ Power Cycle High Voltage mode (PCHV) will initiate a power cycle and HV pulse at
 
 With jumper installed, the auto reset circuit of the programmer is disabled. This protects against accidental overwriting of the firmware and also ensures quick programming sessions by eliminating extra bootloader delays that would be caused by triggering the reset. When updating the firmware, remove the jumper first.
 
+**Circuit Description (Dickson Charge Pump):**
+
+This is a 3-stage charge pump with MCU controlled voltage supply (HVPWR), shut down (HVSD) and two clocks (HVCP1 and HVCP2). The Schottky barrier diode arrays used have low capacitance,  low  forward voltage  drop and low leakage so as not to effect the UPDI signal.  Since there are 3 stages  and 2 clock sources, the HVCP2 will see twice the capacitive load than HVCP1. This unbalance is compensated for by the unbalanced timing delays and pulse widths in the firmware which improves efficiency to the output. There is one MCU cycle dead-time between pulses and the charge pump clock frequency is about 413kHz with 16MHz CPU.
+
+The HV pulse duration is about 700µs and has approximately 250µs exponential ramp-up to 12V. The 12V zener diode has a tight VZ tolerance, low capacitance and low leakage current.  An N-channel MOSFET is used to quickly discharge the capacitors within 5µs, which is well within the 10µs allowed to release the HV pulse. The fast discharge drives a high energy negative pulse at each of the clock signals, so this is clamped to GND by several Schottky diodes to protect the MCU. A Schottky diode is added after the regulator to isolate the charge pump from the UDPI signal during normal UPDI transmission. The programmer's UPDI signal is protected from the 12V pulse by a series 1.2K resistor and a Schottky diode tied to 5V.
+
 
 
 [![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/82fa894ad600b52cbedea52b210728b2.png)](https://oshpark.com/shared_projects/2yeizrXW)
