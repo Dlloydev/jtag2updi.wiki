@@ -9,22 +9,22 @@ The Nano HV UPDI programmer will allow using the additional configuration settin
 
 ### **Bill of Materials**
 
-| Item | Qty  | Reference      | Part Number                                                  | Description                                                  |
-| ---- | ---- | -------------- | ------------------------------------------------------------ | ------------------------------------------------------------ |
-| 1    | 1    | ---            | ---                                                          | [PCB design OSHPARK](https://oshpark.com/shared_projects/4YAyY5Ub) |
-| 2    | 1    | ---            | [1551USB3CLR](http://www.hammondmfg.com/pdf2/1551USB3.pdf)   | Optional USB Enclosure (requires modified cutouts)           |
-| 3    | 2    | D1, D2         | [SDM03MT40-7-F](https://www.diodes.com/assets/Datasheets/ds30372.pdf) | DIODE ARRAY SCHOTTKY 40V SOT26                               |
-| 4    | 1    | D3             | [MM3Z12VST1G](http://www.onsemi.com/pub/Collateral/MM3Z2V4ST1-D.PDF) | DIODE ZENER 12V 300MW SOD323                                 |
-| 5    | 1    | LED1           | [150080BS75000](https://katalog.we-online.com/led/datasheet/150080BS75000.pdf) | LED BLUE CLEAR 0805 SMD                                      |
-| 6    | 1    | R4             | [RC0805JR-0710KL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 10K OHM 5% 1/8W 0805                                 |
-| 7    | 2    | R2, R3         | [RC0805JR-071KL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 1K OHM 5% 1/8W 0805                                  |
-| 8    | 1    | R1             | [RC0805JR-07100RL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 100 OHM 5% 1/8W 0805                                 |
-| 9    | 4    | C1, C2, C3, C4 | [CL21B104KBFNNNG](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 0.1UF 50V X7R 0805                                   |
-| 10   |      | C5             | [CL21A475KAQNNNE](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 4.7UF 25V X5R 0805                                   |
-| 11   | 1    | Q1             | [NX3020NAK,215](https://assets.nexperia.com/documents/data-sheet/NX3020NAK.pdf) | MOSFET NX3020NAK/TO-236AB                                    |
-| 12   | 1    | J1             | ---                                                          | Pin strip male header, 2.54mm, 3-position, BLACK             |
-| 13   | 1    | J2             | ---                                                          | Pin strip male header, 2.54mm, 3-position, RED               |
-| 14   | 1    | J3             | ---                                                          | Pin strip male header, 2.54mm, 2-position, BLACK             |
+| Item | Qty  | Reference      | Part Number                                                  | Description                                                 |
+| ---- | ---- | -------------- | ------------------------------------------------------------ | ----------------------------------------------------------- |
+| 1    | 1    | ---            | ---                                                          | [PCB design OSHPARK](https://oshpark.com/projects/2yeizrXW) |
+| 2    | 1    | ---            | [1551USB3CLR](http://www.hammondmfg.com/pdf2/1551USB3.pdf)   | Optional USB Enclosure (requires modified cutouts)          |
+| 3    | 3    | D1, D2, D3     | [SDM03MT40-7-F](https://www.diodes.com/assets/Datasheets/ds30372.pdf) | DIODE ARRAY SCHOTTKY 40V SOT26                              |
+| 4    | 1    | D4             | [MM3Z12VST1G](http://www.onsemi.com/pub/Collateral/MM3Z2V4ST1-D.PDF) | DIODE ZENER 12V 300MW SOD323                                |
+| 5    | 1    | LED1           | [150080BS75000](https://katalog.we-online.com/led/datasheet/150080BS75000.pdf) | LED BLUE CLEAR 0805 SMD                                     |
+| 6    | 1    | R4             | [RC0805JR-0710KL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 10K OHM 5% 1/8W 0805                                |
+| 7    | 2    | R2, R3         | [RC0805JR-071K2L](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 1.2K OHM 5% 1/8W 0805                               |
+| 8    | 1    | R1             | [RC0805JR-07100RL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 100 OHM 5% 1/8W 0805                                |
+| 9    | 4    | C1, C2, C3, C4 | [CL21B104KBFNNNG](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 0.1UF 50V X7R 0805                                  |
+| 10   |      | C5             | [CL21A475KAQNNNE](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 4.7UF 25V X5R 0805                                  |
+| 11   | 1    | Q1             | [NX3020NAK,215](https://assets.nexperia.com/documents/data-sheet/NX3020NAK.pdf) | MOSFET NX3020NAK/TO-236AB                                   |
+| 12   | 1    | J1             | ---                                                          | Pin strip male header, 2.54mm, 3-position, BLACK            |
+| 13   | 1    | J2             | ---                                                          | Pin strip male header, 2.54mm, 3-position, RED              |
+| 14   | 1    | J3             | ---                                                          | Pin strip male header, 2.54mm, 2-position, BLACK            |
 
 ### Schematic
 
@@ -92,6 +92,6 @@ With jumper installed, the auto reset circuit of the programmer is disabled. Thi
 
 
 
-[![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/e938b6b81d53ebeca06632170bd55a1f.png)](https://oshpark.com/shared_projects/4YAyY5Ub)
+[![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/82fa894ad600b52cbedea52b210728b2.png)](https://oshpark.com/shared_projects/4YAyY5Ub)
 
-[![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/0b75c7ce6f417d55fe6fc64eb40d858b.png)](https://oshpark.com/shared_projects/4YAyY5Ub)
+[![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/e7d9aa4731838a4c3f8ad57d435d81e0.png)](https://oshpark.com/shared_projects/4YAyY5Ub)
