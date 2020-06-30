@@ -2,29 +2,29 @@
 
 ## Introduction
 
-The Nano HV UPDI programmer will allow using the additional configuration settings for the UPDI pin without the fear of getting locked out from the MCU. There are 3 programming modes: UPDI, HV or PCHV (described below).  The PCB is designed to fit in an optional Hammond 1551USB3 enclosure with modified cutout at each end.
+The Nano HV UPDI programmer will allow using the additional configuration settings for the UPDI pin without the fear of getting locked out from the MCU. There are 3 programming modes: UPDI, HV or PCHV (described below).
 
-[![Click to enlarge](images/NanoProgTop.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProgTop.png)
+[![Click to enlarge](images/NanoProgTop.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProgTop.png)[![Click to enlarge](images/NanoProgBot.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProgBot.png)
 
 
 ### **Bill of Materials**
 
-| Item | Qty  | Reference      | Part Number                                                  | Description                                                 |
-| ---- | ---- | -------------- | ------------------------------------------------------------ | ----------------------------------------------------------- |
-| 1    | 1    | ---            | ---                                                          | [PCB design OSHPARK](https://oshpark.com/projects/2yeizrXW) |
-| 2    | 1    | ---            | [1551USB3CLR](http://www.hammondmfg.com/pdf2/1551USB3.pdf)   | Optional USB Enclosure (requires modified cutouts)          |
-| 3    | 3    | D1, D2, D3     | [SDM03MT40-7-F](https://www.diodes.com/assets/Datasheets/ds30372.pdf) | DIODE ARRAY SCHOTTKY 40V SOT26                              |
-| 4    | 1    | D4             | [MM3Z12VST1G](http://www.onsemi.com/pub/Collateral/MM3Z2V4ST1-D.PDF) | DIODE ZENER 12V 300MW SOD323                                |
-| 5    | 1    | LED1           | [150080BS75000](https://katalog.we-online.com/led/datasheet/150080BS75000.pdf) | LED BLUE CLEAR 0805 SMD                                     |
-| 6    | 1    | R4             | [RC0805JR-0710KL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 10K OHM 5% 1/8W 0805                                |
-| 7    | 2    | R2, R3         | [RC0805JR-071K2L](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 1.2K OHM 5% 1/8W 0805                               |
-| 8    | 1    | R1             | [RC0805JR-07100RL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 100 OHM 5% 1/8W 0805                                |
-| 9    | 4    | C1, C2, C3, C4 | [CL21B104KBFNNNG](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 0.1UF 50V X7R 0805                                  |
-| 10   |      | C5             | [CL21A475KAQNNNE](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 4.7UF 25V X5R 0805                                  |
-| 11   | 1    | Q1             | [NX3020NAK,215](https://assets.nexperia.com/documents/data-sheet/NX3020NAK.pdf) | MOSFET NX3020NAK/TO-236AB                                   |
-| 12   | 1    | J1             | ---                                                          | Pin strip male header, 2.54mm, 3-position, BLACK            |
-| 13   | 1    | J2             | ---                                                          | Pin strip male header, 2.54mm, 3-position, RED              |
-| 14   | 1    | J3             | ---                                                          | Pin strip male header, 2.54mm, 2-position, BLACK            |
+| Item | Qty  | Reference          | Part Number                                                  | Description                                      |
+| ---- | ---- | ------------------ | ------------------------------------------------------------ | ------------------------------------------------ |
+| 1    | 1    | ---                | [PCB design OSHPARK](https://oshpark.com/projects/2yeizrXW)  | PCB shared design                                |
+| 2    | 3    | D1, D2, D3         | [SDM03MT40-7-F](https://www.diodes.com/assets/Datasheets/ds30372.pdf) | DIODE ARRAY SCHOTTKY 40V SOT26                   |
+| 3    | 1    | D4                 | [MM3Z12VST1G](http://www.onsemi.com/pub/Collateral/MM3Z2V4ST1-D.PDF) | DIODE ZENER 12V 300MW SOD323                     |
+| 4    | 1    | LED1               | [150080BS75000](https://katalog.we-online.com/led/datasheet/150080BS75000.pdf) | LED BLUE CLEAR 0805 SMD                          |
+| 5    | 1    | R4                 | [RC0805JR-0710KL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 10K OHM 5% 1/8W 0805                     |
+| 6    | 2    | R2, R3             | [RC0805JR-071K2L](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 1.2K OHM 5% 1/8W 0805                    |
+| 7    | 1    | R1                 | [RC0805JR-07100RL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 100 OHM 5% 1/8W 0805                     |
+| 8    | 4    | C1, C2, C3, C4     | [CL21B104KBFNNNG](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 0.1UF 50V X7R 0805                       |
+| 9    |      | C5                 | [CL21A475KAQNNNE](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 4.7UF 25V X5R 0805                       |
+| 10   | 1    | Q1                 | [NX3020NAK,215](https://assets.nexperia.com/documents/data-sheet/NX3020NAK.pdf) | MOSFET NX3020NAK/TO-236AB                        |
+| 11   | 1    | J1 (UPDI)          | ---                                                          | Pin strip male header, 2.54mm, 3-position, BLACK |
+| 12   | 1    | J2 (MODE)          | ---                                                          | Pin strip male header, 2.54mm, 3-position, RED   |
+| 13   | 1    | J3 (Write Protect) | ---                                                          | Pin strip male header, 2.54mm, 2-position, BLACK |
+| 14   | 2    | ---                | ---                                                          | Female socket header, 2.54mm, 15-position        |
 
 ### Schematic
 
@@ -98,6 +98,9 @@ The HV pulse duration is about 700µs and has approximately 250µs exponential r
 
 
 
-[![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/82fa894ad600b52cbedea52b210728b2.png)](https://oshpark.com/shared_projects/2yeizrXW)
+[![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/37cce55cafa3615174815db1968ae783.png)](https://oshpark.com/shared_projects/cxgBKsCQ)
 
-[![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/e7d9aa4731838a4c3f8ad57d435d81e0.png)](https://oshpark.com/shared_projects/2yeizrXW)
+
+
+[![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/10ca95a746f75ef62dd2e82bb3a4d759.png)](https://oshpark.com/shared_projects/cxgBKsCQ)
+
