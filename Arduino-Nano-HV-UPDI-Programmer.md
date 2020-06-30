@@ -11,7 +11,7 @@ The Nano HV UPDI programmer will allow using the additional configuration settin
 
 | Item | Qty  | Reference          | Part Number                                                  | Description                                      |
 | ---- | ---- | ------------------ | ------------------------------------------------------------ | ------------------------------------------------ |
-| 1    | 1    | ---                | [PCB design OSHPARK](https://oshpark.com/projects/2yeizrXW)  | PCB shared design                                |
+| 1    | 1    | ---                | [PCB design OSHPARK](https://oshpark.com/shared_projects/cxgBKsCQ) | PCB shared design                                |
 | 2    | 3    | D1, D2, D3         | [SDM03MT40-7-F](https://www.diodes.com/assets/Datasheets/ds30372.pdf) | DIODE ARRAY SCHOTTKY 40V SOT26                   |
 | 3    | 1    | D4                 | [MM3Z12VST1G](http://www.onsemi.com/pub/Collateral/MM3Z2V4ST1-D.PDF) | DIODE ZENER 12V 300MW SOD323                     |
 | 4    | 1    | LED1               | [150080BS75000](https://katalog.we-online.com/led/datasheet/150080BS75000.pdf) | LED BLUE CLEAR 0805 SMD                          |
