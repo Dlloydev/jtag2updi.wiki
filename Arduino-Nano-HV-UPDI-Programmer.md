@@ -9,22 +9,22 @@ The Nano HV UPDI programmer will allow using the additional configuration settin
 
 ### **Bill of Materials**
 
-| Item | Qty  | Reference          | Part Number                                                  | Description                                      |
-| ---- | ---- | ------------------ | ------------------------------------------------------------ | ------------------------------------------------ |
-| 1    | 1    | ---                | [PCB design OSHPARK](https://oshpark.com/shared_projects/cxgBKsCQ) | PCB shared design                                |
-| 2    | 3    | D1, D2, D3         | [SDM03MT40-7-F](https://www.diodes.com/assets/Datasheets/ds30372.pdf) | DIODE ARRAY SCHOTTKY 40V SOT26                   |
-| 3    | 1    | D4                 | [MM3Z12VST1G](http://www.onsemi.com/pub/Collateral/MM3Z2V4ST1-D.PDF) | DIODE ZENER 12V 300MW SOD323                     |
-| 4    | 1    | LED1               | [150080BS75000](https://katalog.we-online.com/led/datasheet/150080BS75000.pdf) | LED BLUE CLEAR 0805 SMD                          |
-| 5    | 1    | R4                 | [RC0805JR-0710KL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 10K OHM 5% 1/8W 0805                     |
-| 6    | 2    | R2, R3             | [RC0805JR-071K2L](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 1.2K OHM 5% 1/8W 0805                    |
-| 7    | 1    | R1                 | [RC0805JR-07100RL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 100 OHM 5% 1/8W 0805                     |
-| 8    | 4    | C1, C2, C3, C4     | [CL21B104KBFNNNG](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 0.1UF 50V X7R 0805                       |
-| 9    |      | C5                 | [CL21A475KAQNNNE](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 4.7UF 25V X5R 0805                       |
-| 10   | 1    | Q1                 | [NX3020NAK,215](https://assets.nexperia.com/documents/data-sheet/NX3020NAK.pdf) | MOSFET NX3020NAK/TO-236AB                        |
-| 11   | 1    | J1 (UPDI)          | ---                                                          | Pin strip male header, 2.54mm, 3-position, BLACK |
-| 12   | 1    | J2 (MODE)          | ---                                                          | Pin strip male header, 2.54mm, 3-position, RED   |
-| 13   | 1    | J3 (Write Protect) | ---                                                          | Pin strip male header, 2.54mm, 2-position, BLACK |
-| 14   | 2    | ---                | ---                                                          | Female socket header, 2.54mm, 15-position        |
+| Item | Qty  | Reference          | Part Number                                                  | Description                                       |
+| ---- | ---- | ------------------ | ------------------------------------------------------------ | ------------------------------------------------- |
+| 1    | 1    | ---                | [PCB design OSHPARK](https://oshpark.com/shared_projects/cxgBKsCQ) | PCB shared design                                 |
+| 2    | 3    | D1, D2, D3         | [SDM03MT40-7-F](https://www.diodes.com/assets/Datasheets/ds30372.pdf) | DIODE ARRAY SCHOTTKY 40V SOT26                    |
+| 3    | 1    | D4                 | [MM3Z12VST1G](http://www.onsemi.com/pub/Collateral/MM3Z2V4ST1-D.PDF) | DIODE ZENER 12V 300MW SOD323                      |
+| 4    | 1    | LED1               | [150080BS75000](https://katalog.we-online.com/led/datasheet/150080BS75000.pdf) | LED BLUE CLEAR 0805 SMD                           |
+| 5    | 1    | R4                 | [RC0805JR-0710KL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 10K OHM 5% 1/8W 0805                      |
+| 6    | 2    | R2, R3             | [RC0805JR-071K2L](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 1.2K OHM 5% 1/8W 0805                     |
+| 7    | 1    | R1                 | [RC0805JR-07100RL](https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_10.pdf) | RES SMD 100 OHM 5% 1/8W 0805                      |
+| 8    | 4    | C1, C2, C3, C4     | [CL21B104KBFNNNG](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 0.1UF 50V X7R 0805                        |
+| 9    |      | C5                 | [CL21A475KAQNNNE](https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf) | CAP CER 4.7UF 25V X5R 0805                        |
+| 10   | 1    | Q1                 | [NX3020NAK,215](https://assets.nexperia.com/documents/data-sheet/NX3020NAK.pdf) | MOSFET NX3020NAK/TO-236AB                         |
+| 11   | 1    | J1 (UPDI)          | ---                                                          | Pin strip male header, 2.54mm, 3-position, BLUE   |
+| 12   | 1    | J2 (MODE)          | ---                                                          | Pin strip male header, 2.54mm, 3-position, RED    |
+| 13   | 1    | J3 (Write Protect) | ---                                                          | Pin strip male header, 2.54mm, 2-position, YELLOW |
+| 14   | 2    | ---                | ---                                                          | Female socket header, 2.54mm, 15-position         |
 
 ### Schematic
 
@@ -88,7 +88,7 @@ Power Cycle High Voltage mode (PCHV) will initiate a power cycle and HV pulse at
 
 **Write Protect (WP):**
 
-With jumper installed, the auto reset circuit of the programmer is disabled. This protects against accidental overwriting of the firmware and also ensures quick programming sessions by eliminating extra bootloader delays that would be caused by triggering the reset. When updating the firmware, remove the jumper first.
+With jumper installed, the auto reset circuit of the programmer is disabled. This protects against accidental overwriting of the firmware and also ensures quick programming sessions by eliminating extra bootloader delays that would be caused by triggering the reset. Remove the jumper prior to updating the firmware.
 
 **Circuit Description (Dickson Charge Pump):**
 
