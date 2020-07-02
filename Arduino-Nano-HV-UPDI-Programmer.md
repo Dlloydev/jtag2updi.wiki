@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The Nano HV UPDI programmer will allow using the additional configuration settings for the UPDI pin without the fear of getting locked out from the MCU. There are 3 programming modes: UPDI, HV or PCHV (described below).
+The Nano HV UPDI programmer will allow using the additional configuration settings for the UPDI pin without the fear of getting locked out from the MCU. There are 3 programming modes: UPDI, HV or PCHV (described below). The target voltage is 5V.
 
 [![Click to enlarge](images/NanoProgTop.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProgTop.png)[![Click to enlarge](images/NanoProgBot.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProgBot.png)
 
@@ -12,7 +12,7 @@ The Nano HV UPDI programmer will allow using the additional configuration settin
 | Item | Qty  | Reference          | Part Number                                                  | Description                                       |
 | ---- | ---- | ------------------ | ------------------------------------------------------------ | ------------------------------------------------- |
 | 1    | 1    | ---                | [PCB design OSHPARK](https://oshpark.com/shared_projects/cxgBKsCQ) | PCB shared design                                 |
-| 2    | 1    | ---                | A000005                                                      | Arduino Nano                                      |
+| 2    | 1    | ---                | [A000005](https://store.arduino.cc/usa/arduino-nano)         | Arduino Nano                                      |
 | 3    | 3    | D1, D2, D3         | [SDM03MT40-7-F](https://www.diodes.com/assets/Datasheets/ds30372.pdf) | DIODE ARRAY SCHOTTKY 40V SOT26                    |
 | 4    | 1    | D4                 | [MM3Z12VST1G](http://www.onsemi.com/pub/Collateral/MM3Z2V4ST1-D.PDF) | DIODE ZENER 12V 300MW SOD323                      |
 | 5    | 1    | LED1               | [150080BS75000](https://katalog.we-online.com/led/datasheet/150080BS75000.pdf) | LED BLUE CLEAR 0805 SMD                           |
