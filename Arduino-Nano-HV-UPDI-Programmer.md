@@ -4,7 +4,7 @@
 
 The Nano HV UPDI programmer will allow using the additional configuration settings for the UPDI pin without the fear of getting locked out from the MCU. There are 3 programming modes: UPDI, HV or PCHV (described below). The target voltage is 5V.
 
-[![Click to enlarge](images/NanoProgTop.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProgTop.png)[![Click to enlarge](images/NanoProgBot.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProgBot.png)
+[![Click to enlarge](images/NanoProg1.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProg1.png)[![Click to enlarge](images/NanoProg2.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProg2.png)[![Click to enlarge](images/NanoProg3.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProg3.png)[![Click to enlarge](images/NanoProg4.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProg4.png)
 
 
 ### **Bill of Materials**
@@ -105,3 +105,6 @@ The HV pulse duration is about 700µs and has approximately 250µs exponential r
 
 [![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/10ca95a746f75ef62dd2e82bb3a4d759.png)](https://oshpark.com/shared_projects/cxgBKsCQ)
 
+
+
+[![Click to enlarge](images/NanoProgTop.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProgTop.png)[![Click to enlarge](images/NanoProgBot.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProgBot.png)
