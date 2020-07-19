@@ -4,7 +4,7 @@
 
 The Nano HV UPDI programmer will allow using the additional configuration settings for the UPDI pin without the fear of getting locked out from the MCU. There are 3 programming modes: UPDI, HV or PCHV (described below). The target voltage is 5V.
 
-[![Click to enlarge](images/NanoProg1.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProg1.png)[![Click to enlarge](images/NanoProg2.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProg2.png)[![Click to enlarge](images/NanoProg3.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProg3.png)[![Click to enlarge](images/NanoProg4.png)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProg4.png)
+[![Click to enlarge](images/NanoProg1.jpg)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProg1.jpg)[![Click to enlarge](images/NanoProg2.jpg)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProg2.jpg)[![Click to enlarge](images/NanoProg3.jpg)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProg3.jpg)[![Click to enlarge](images/NanoProg4.jpg)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/NanoProg4.jpg)
 
 
 ### **Bill of Materials**
