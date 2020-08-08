@@ -2,6 +2,8 @@
 
 ##### CAUTION: This procedure assumes you are using a HV UPDI programmer.
 
+![](images/NanoProg1tiny.jpg)
+
 1. In "Tools", select the desired options for your board, chip, etc. (non-optiboot)
 
 2. Run "Burn Bootloader"
