@@ -1,4 +1,4 @@
-#### Manually changing the reset pin configuration for non-optiboot definitions:
+### Manually changing the reset pin configuration for non-optiboot definitions:
 
 ##### CAUTION: This procedure assumes you are using a HV UPDI programmer.
 
