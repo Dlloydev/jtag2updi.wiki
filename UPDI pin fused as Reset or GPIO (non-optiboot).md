@@ -1,8 +1,14 @@
 ### Manually changing the reset pin configuration for non-optiboot definitions:
 
-##### CAUTION: This procedure assumes you are using a HV UPDI programmer.
 
-![](images/NanoProg1tiny.jpg)
+
+<p align="center"><b>
+CAUTION: This procedure assumes you are using a HV UPDI programmer. </b></p>
+<p align="center">
+<img src=https://user-images.githubusercontent.com/63488701/89702420-295e3c80-d90f-11ea-841a-b82ef96e2c96.jpg>
+</p>
+
+
 
 1. In "Tools", select the desired options for your board, chip, etc. (non-optiboot)
 
@@ -21,7 +27,7 @@
 
 8. Open the Command Prompt, paste and enter (this runs avrdude and updates the fuses)
 
-   
+    
 
 | Fuse5 Hex | Fuse5 Binary | PA0 Configuration | Save EEPROM  |
 | --------- | ------------ | ----------------- | ------------ |
