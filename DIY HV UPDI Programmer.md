@@ -49,7 +49,7 @@ This HV programmer will allow using the additional configuration settings for th
 
 5. From the IDE, select Tools > Programmer > "jtag2updi (megaTinyCore)". 
 
-You can now use the Nano HV programmer to "Burn Bootloader" or to "Upload Using Programmer" from the Arduino IDE.  Make sure to choose the appropriate board, chip and port setting target.
+You can now use the Nano HV programmer to "Burn Bootloader" or to "Upload Using Programmer" from the Arduino IDE.  Make sure to choose the appropriate board, chip and port setting for the target.
 
 ### Functional Description
 
@@ -81,7 +81,3 @@ This mode applies the 12V UPDI enable sequence (HV pulse) at the start of the pr
 **PCHV Mode:**
 
 Power Cycle High Voltage mode (PCHV) will initiate a power cycle and HV pulse at the start of the programming sequence. At the end of the sequence, a second power cycle will occur which causes any new fuse setting to take effect. The power cycle OFF duration has been set to 10ms. This mode would be used when the UPDI/Reset pin is configured as Reset or as GPIO.
-
-**Hardware Status:**
-
-No known issues. 

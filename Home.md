@@ -14,4 +14,6 @@ At the time of writing, there doesn't exist dedicated HV UPDI programming hardwa
 
 ## 1.  [Arduino Nano HV UPDI programmer](https://github.com/Dlloydev/jtag2updi/wiki/Arduino-Nano-HV-UPDI-Programmer)
 
-## 2.  [DIY HV UPDI programmer](https://github.com/Dlloydev/jtag2updi/wiki/DIY-HV-UPDI-Programmer)
+## 2.  [DIY ATtiny HV UPDI programmer](https://github.com/Dlloydev/jtag2updi/wiki/DIY-ATtiny-HV-UPDI-Programmer)
+
+## 3.  [DIY Nano HV UPDI programmer](https://github.com/Dlloydev/jtag2updi/wiki/DIY-HV-UPDI-Programmer)
