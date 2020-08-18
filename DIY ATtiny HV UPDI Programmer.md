@@ -8,20 +8,21 @@ This programmer has all the features of the Nano HV UPDI Programmer but doesn't 
 
 [![Click to enlarge](images/ATtiny16x4Pinout.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/ATtiny16x4Pinout.gif)
 
-### **Sample Bill of Materials **
+## Bill of Materials (example) 
 
 | Item | Qty  | Part Number                                                  | Description                                                  |
 | ---- | ---- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | 1    | 1    | [ATtiny1614/1604 dev board](https://www.tindie.com/products/drazzy/attiny16141604-dev-board-arduino-compatible/) | Arduino compatible development/breakout board with optiboot and auto-reset circuit. |
-| 2    | 1    | [Arduino Nano HV UPDI Programmer PCB for tinyAVR 0/1](https://www.tindie.com/products/dlloyd/arduino-nano-hv-updi-programmer-for-tinyavr-01/) | Circuit board providing 12V charge pump circuit, HV LED, firmware update jumper (WP), mode select jumper (3 modes) and 3-pin target interface. |
-| 3    | 1    | [MIC2005A-1YM5](https://ww1.microchip.com/downloads/en/DeviceDoc/mic20xx.pdf) | High-side power switch, active high enable (requires SOT23-5 adapter) |
+| 2    | 1    | Serial Adapter                                               | Serial adapter (5V) with DTR or RTS                          |
+| 3    | 1    | [Arduino Nano HV UPDI Programmer PCB for tinyAVR 0/1](https://www.tindie.com/products/dlloyd/arduino-nano-hv-updi-programmer-for-tinyavr-01/) | Circuit board providing 12V charge pump circuit, HV LED, firmware update jumper (WP), mode select jumper (3 modes) and 3-pin target interface. |
+| 4    | 1    | [MIC2005A-1YM5](https://ww1.microchip.com/downloads/en/DeviceDoc/mic20xx.pdf) | High-side power switch, active high enable (requires SOT23-5 adapter) |
 
-### Schematic
+## Schematic
 
 None provided as you may want to create your own custom board or prototype. Refer to the schematics and datasheets provided with your chosen components. 
 
 
-### Assembly and Setup
+## Assembly and Setup
 
 1. Install [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore/blob/master/Installation.md)
 
@@ -47,10 +48,10 @@ None provided as you may want to create your own custom board or prototype. Refe
 
 You can now use the ATtiny HV programmer to "Burn Bootloader" or to "Upload Using Programmer" from the Arduino IDE.  Make sure to choose the appropriate board, chip and port setting for the target.
 
-### Programmer Mode
+## Programmer Mode
 
-| Voltage on Mode (PA1)              | Prog Mode | PA0 Configurations | HV Pulse | Power Cycle |
-| ---------------------------------- | --------- | ------------------ | -------- | ----------- |
-| 0V-1.9V (connect to GND)           | UPDI      | UPDI               | NO       | NO          |
-| 2.0V-3.9V (connect to 2.5V - 3.3V) | HV        | UPDI, RESET        | YES      | NO          |
-| 4V-5V (connect to 5V)              | PCHV      | UPDI, RESET, GPIO  | YES      | YES         |
+| Prog Mode | PA1 Volts        | PA0 Configurations | HV Pulse | Power Cycle |
+| --------- | ---------------- | ------------------ | -------- | ----------- |
+| UPDI      | GND (0-1.9V)     | UPDI               | NO       | NO          |
+| HV        | Divider (2-3.9V) | UPDI, RESET        | YES      | NO          |
+| PCHV      | VCC (4-5V)       | UPDI, RESET, GPIO  | YES      | YES         |
