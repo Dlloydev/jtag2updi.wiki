@@ -6,11 +6,10 @@ This programmer has all the features of the Nano HV UPDI Programmer but doesn't 
 
 ## Pinouts
 
-[![Click to enlarge](images/ATtiny16x4Pinout.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/ATtiny16x4Pinout.gif)
-
-[![Click to enlarge](images/ATtinyx6.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/ATtinyx6.gif)
-
-[![Click to enlarge](images/ATtinyx7.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/ATtinyx7.gif)
+|                    Click image to enlarge                    |
+| :----------------------------------------------------------: |
+| [![Click to enlarge](images/ATtiny16x4PinoutSmall.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/ATtiny16x4Pinout.gif)     [![Click to enlarge](images/ATtinyx6Small.gif)	](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/ATtinyx6.gif) |
+| [![Click to enlarge](images/ATtinyx7Small.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/ATtinyx7.gif) |
 
 ## Bill of Materials (example) 
 
