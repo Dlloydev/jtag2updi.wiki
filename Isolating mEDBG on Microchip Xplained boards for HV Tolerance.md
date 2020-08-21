@@ -16,6 +16,7 @@ This  example shows additional clarification on disconnecting mEDBGon the  [ATti
 
 ### Note:
 
-If using **HV Mode** on your HV UPDI Programmer, at minimum, you'll only need to remove the R200 jumper.
+- [x] If using **HV Mode** on your HV UPDI Programmer, at minimum, you'll only need to remove the R200 jumper.
 
-If using **PCHV Mode**, this provides a target power cycle, therefore Power disconnect (VCC jumper) and complete mEDBG disconnect (R200, R201 and R203 jumpers)  needs to be removed.
+- [x] If using **PCHV Mode**, this provides a target power cycle, therefore Power disconnect (VCC jumper) and complete mEDBG disconnect (R200, R201 and R203 jumpers)  needs to be removed.
+- [x] Now the target / HV UPDI Programmer connections can be made to VCC, GND and UPDI/PA0.
