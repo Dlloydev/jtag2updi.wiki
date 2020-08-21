@@ -4,9 +4,9 @@ The updated jtag2updi firmware supports using an ATtiny1604 or ATtiny1614 as a H
 
 This programmer has all the features of the Nano HV UPDI Programmer but doesn't require an Arduino board add-on as the MCU, serial adapter and auto reset circuit make it operate like an Arduino. The power-cycle feature requires an external power switch.
 
-## Pinout
+## Pinouts
 
-[![Click to enlarge](images/ATtiny16x4Pinout.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/ATtiny16x4Pinout.gif)
+[![Click to enlarge](images/ATtiny16x4Pinout.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/ATtiny16x4Pinout.gif)[![Click to enlarge](images/ATtiny16x6Pinout.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/ATtiny16x6Pinout.gif)[![Click to enlarge](images/ATtiny16x7Pinout.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/ATtiny16x7Pinout.gif)
 
 ## Bill of Materials (example) 
 
