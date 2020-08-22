@@ -31,6 +31,8 @@ No full schematic provided as you may want to create your own custom board or pr
 <p align="center">
 <img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/JPA0.gif>
 </p>
+
+
 #### Firmware Switch
 
 
@@ -45,6 +47,8 @@ No full schematic provided as you may want to create your own custom board or pr
 <p align="center">
 <img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/Mode.gif>
 </p>
+
+
 
 #### Programming Mode
 
