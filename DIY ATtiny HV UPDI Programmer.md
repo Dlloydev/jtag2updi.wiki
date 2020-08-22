@@ -39,7 +39,7 @@ Note that a simple auto-reset circuit and firmware update (FW) jumper or switch 
 
 4. Reinstall the FW jumper and connect serial RX, TX  and RTS/DTR signals to the programmer's MCU.
 
-6. Now you can use the serial port to Install the [HV Programmer Firmware](https://github.com/Dlloydev/jtag2updi) :
+6. Now you can use the serial port to Install the [HV Programmer Firmware](https://github.com/Dlloydev/jtag2updi) 
 
    ●  Click on the green "Clone or download" button, then select "Download ZIP".
 
