@@ -1,3 +1,5 @@
+
+
 ### Introduction
 
 The updated jtag2updi firmware supports using an ATtiny1604, 1614, 1606, 1616, 3216, 1607, 1617 or 3217 as a HV UPDI programmer.  Just use a  breakout board or development board for the host MCU. Use any 5V USB serial adapter having an RTS or DTR signal to allow a firmware update of the programmer.
@@ -24,17 +26,33 @@ This programmer has all the features of the Nano HV UPDI Programmer but doesn't 
 
 No full schematic provided as you may want to create your own custom board or prototype. Refer to the schematics and datasheets provided with your chosen components. 
 
-##### UPDI/RESET (PA0)
+#### UPDI/RESET (PA0)
 
 <p align="center">
 <img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/JPA0.gif>
 </p>
+#### Firmware Switch
+
 
 | JPA0    | FUNCTION                                                     |
 | ------- | ------------------------------------------------------------ |
 | REMOVED | Normal operation, PA0 used as reset pin for pushbutton control. The 470Ω resistor protects PA0 from being inadvertently shorted for the functions below. |
 | 1-2     | RTS/DTR auto-reset connected, used when updating firmware using serial. An external resistor pullup is not required because the ATtiny's PA0 pin has an internal pullup (typical 35K). When RTS/DTR returns high, the clamping diode clips the 10V spike from the capacitor. This prevents unwanted mode change of PA0 to UPDI mode. The capacitor provides a one-shot pulse for a quick and reliable programming sequence. |
 | 2-3     | UPDI, factory programming using HV programmer. This resolves the "Chicken and Egg Problem". |
+
+#### Mode Selection
+
+<p align="center">
+<img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/Mode.gif>
+</p>
+
+#### Programming Mode
+
+| Jumper        | Mode | PA0 Configurations | HV Pulse | Power Cycle |
+| ------------- | ---- | ------------------ | -------- | ----------- |
+| REMOVED (GND) | UPDI | UPDI               | NO       | NO          |
+| 1-2  (2.5V)   | HV   | UPDI, RESET        | YES      | NO          |
+| 2-3  (5V)     | PCHV | UPDI, RESET, GPIO  | YES      | YES         |
 
 ### Firmware Installation
 
@@ -56,12 +74,4 @@ No full schematic provided as you may want to create your own custom board or pr
 
 
 You can now use the ATtiny HV UPDI Programmer to "Burn Bootloader" or to "Upload Using Programmer" to the ATtiny target MCU using the Arduino IDE.  Make sure to choose the appropriate board, chip and port setting for the target.
-
-### Programmer Mode
-
-| Prog Mode | PA1 Volts        | PA0 Configurations | HV Pulse | Power Cycle |
-| --------- | ---------------- | ------------------ | -------- | ----------- |
-| UPDI      | GND (0-1.9V)     | UPDI               | NO       | NO          |
-| HV        | Divider (2-3.9V) | UPDI, RESET        | YES      | NO          |
-| PCHV      | VCC (4-5V)       | UPDI, RESET, GPIO  | YES      | YES         |
 
