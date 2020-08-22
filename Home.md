@@ -10,10 +10,23 @@ The HV UPDI programmers here are open source hardware designed to work with the 
 
 At the time of writing, there doesn't exist dedicated HV UPDI programming hardware designed for these tinyAVRs while using the Arduino IDE.  This type of programmer will open up possibilities for utilizing the UPDI/Reset/GPIO pin (PA0) in your design for various purposes, while alleviating the fear of getting locked out from the MCU.
 
-## Options:
+## Options
 
 ## 1.  [Arduino Nano HV UPDI programmer](https://github.com/Dlloydev/jtag2updi/wiki/Arduino-Nano-HV-UPDI-Programmer)
 
 ## 2.  [DIY ATtiny HV UPDI programmer](https://github.com/Dlloydev/jtag2updi/wiki/DIY-ATtiny-HV-UPDI-Programmer)
 
 ## 3.  [DIY Nano HV UPDI programmer](https://github.com/Dlloydev/jtag2updi/wiki/DIY-HV-UPDI-Programmer)
+
+## Compare
+
+| HV UPDI Programmer                 |       Arduino Nano        |                DIY ATtiny                |             DIY Nano             |
+| ---------------------------------- | :-----------------------: | :--------------------------------------: | :------------------------------: |
+| **Feature**                        | ![](images/NanoHVpcb.jpg) | ![](images/ATtiny16x4PinoutSmall200.gif) | ![](images/NanoHVbreadboard.jpg) |
+| Target Voltage                     |            5V             |               User Defined               |                5V                |
+| Programmer's MCU                   |     ATmega328P, 16MHz     |                Attiny 0/1                |        ATmega328P, 16MHz         |
+| MCU Board Required                 |    Yes (Arduino Nano)     |                    No                    |        Yes (Arduino Nano)        |
+| Operating Modes                    |      UPDI, HV, PCHV       |              UPDI, HV, PCHV              |          UPDI, HV, PCHV          |
+| Max Target Current for Power Cycle |         60-80 mA          |               User Defined               |             60-80 mA             |
+| 5V to 12V Converter                | Dickson Charge Pump, 10mA |               User Defined               |        ST662ABD-TR, 30mA         |
+

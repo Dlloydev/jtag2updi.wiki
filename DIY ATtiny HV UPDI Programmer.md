@@ -6,12 +6,16 @@ The updated jtag2updi firmware supports using an ATtiny1604, 1614, 1606, 1616, 3
 
 This programmer has all the features of the Nano HV UPDI Programmer but doesn't require an Arduino add-on board for the MCU. The power-cycle feature requires an external power switch.
 
+
+
 ### Pinouts
 
 |                    Click image to enlarge                    |
 | :----------------------------------------------------------: |
 | [![Click to enlarge](images/ATtiny16x4PinoutSmall.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/ATtiny16x4Pinout.gif)     [![Click to enlarge](images/ATtinyx6Small.gif)	](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/ATtinyx6.gif) |
 | [![Click to enlarge](images/ATtinyx7Small.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/ATtinyx7.gif) |
+
+
 
 ### Bill of Materials (example) 
 
@@ -22,18 +26,20 @@ This programmer has all the features of the Nano HV UPDI Programmer but doesn't 
 | 3    | 1    | [Arduino Nano HV UPDI Programmer PCB for tinyAVR 0/1](https://www.tindie.com/products/dlloyd/arduino-nano-hv-updi-programmer-for-tinyavr-01/) | Circuit board providing 12V charge pump circuit, HV LED, mode select jumper (3 modes) and 3-pin target interface. |
 | 4    | 1    | [MIC2005A-1YM5](https://ww1.microchip.com/downloads/en/DeviceDoc/mic20xx.pdf) | High-side power switch, active high enable (requires SOT23-5 adapter) |
 
+
+
 ### Schematic
 
 No full schematic provided as you may want to create your own custom board or prototype. Refer to the schematics and datasheets provided with your chosen components. 
 
-#### UPDI/RESET (PA0)
+### UPDI/RESET (PA0)
 
 <p align="center">
 <img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/JPA0.gif>
 </p>
 
 
-#### Firmware Switch
+### Firmware Switch
 
 
 | JPA0    | FUNCTION                                                     |
@@ -42,7 +48,9 @@ No full schematic provided as you may want to create your own custom board or pr
 | 1-2     | RTS/DTR auto-reset connected, used when updating firmware using serial. An external resistor pullup is not required because the ATtiny's PA0 pin has an internal pullup (typical 35K). When RTS/DTR returns high, the clamping diode clips the 10V spike from the capacitor. This prevents unwanted mode change of PA0 to UPDI mode. The capacitor provides a one-shot pulse for a quick and reliable programming sequence. |
 | 2-3     | UPDI, factory programming using HV programmer. This resolves the "Chicken and Egg Problem". |
 
-#### Mode Selection
+
+
+### Mode Selection
 
 <p align="center">
 <img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/Mode.gif>
@@ -50,13 +58,21 @@ No full schematic provided as you may want to create your own custom board or pr
 
 
 
-#### Programming Mode
+### Programming Mode
 
 | Jumper        | Mode | PA0 Configurations | HV Pulse | Power Cycle |
 | ------------- | ---- | ------------------ | -------- | ----------- |
 | REMOVED (GND) | UPDI | UPDI               | NO       | NO          |
 | 1-2  (2.5V)   | HV   | UPDI, RESET        | YES      | NO          |
 | 2-3  (5V)     | PCHV | UPDI, RESET, GPIO  | YES      | YES         |
+
+
+
+### HVUPDI
+
+<p align="center">
+<img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/HVUPDI.gif>
+</p>
 
 ### Firmware Installation
 
