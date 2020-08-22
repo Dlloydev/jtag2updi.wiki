@@ -17,7 +17,7 @@ This programmer has all the features of the Nano HV UPDI Programmer but doesn't 
 | ---- | ---- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | 1    | 1    | [ATtiny1614/1604 dev board](https://www.tindie.com/products/drazzy/attiny16141604-dev-board-arduino-compatible/) | Arduino compatible development/breakout board with optiboot and auto-reset circuit. |
 | 2    | 1    | Serial Adapter                                               | Serial adapter (5V) with DTR or RTS signal                   |
-| 3    | 1    | [Arduino Nano HV UPDI Programmer PCB for tinyAVR 0/1](https://www.tindie.com/products/dlloyd/arduino-nano-hv-updi-programmer-for-tinyavr-01/) | Circuit board providing 12V charge pump circuit, HV LED, firmware update jumper (WP), mode select jumper (3 modes) and 3-pin target interface. |
+| 3    | 1    | [Arduino Nano HV UPDI Programmer PCB for tinyAVR 0/1](https://www.tindie.com/products/dlloyd/arduino-nano-hv-updi-programmer-for-tinyavr-01/) | Circuit board providing 12V charge pump circuit, HV LED, mode select jumper (3 modes) and 3-pin target interface. |
 | 4    | 1    | [MIC2005A-1YM5](https://ww1.microchip.com/downloads/en/DeviceDoc/mic20xx.pdf) | High-side power switch, active high enable (requires SOT23-5 adapter) |
 
 ## Schematic
