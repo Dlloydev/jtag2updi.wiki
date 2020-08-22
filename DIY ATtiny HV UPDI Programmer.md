@@ -24,7 +24,7 @@ This programmer has all the features of the Nano HV UPDI Programmer but doesn't 
 
 None provided as you may want to create your own custom board or prototype. Refer to the schematics and datasheets provided with your chosen components. 
 
-Note that an auto-reset circuit and firmware update (FW) jumper or switch is recommended to connect  RTS/DTR to UPDI/RESET and to allow firmware update.
+Note that a simple auto-reset circuit and firmware update (FW) jumper or switch is recommended to connect  RTS/DTR to UPDI/RESET and to allow firmware update. An external resistor pullup is not required because the ATtiny's UPDI/RESET pin has an internal pullup (typical 35K). The clamping diode is recommended to prevent the possibility of the capacitor inadvertently changing PA0 back to UPDI mode when RTS/DTR returns high.
 
 <p align="center">
 <img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/autoReset.gif>
