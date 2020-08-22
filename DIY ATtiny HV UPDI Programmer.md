@@ -24,9 +24,11 @@ This programmer has all the features of the Nano HV UPDI Programmer but doesn't 
 
 None provided as you may want to create your own custom board or prototype. Refer to the schematics and datasheets provided with your chosen components. 
 
-Note that an auto-reset circuit is not required, just a jumper or switch could be used to connect  RTS/DTR to UPDI/RESET and to allow firmware update.
+Note that an auto-reset circuit and firmware update (FW) jumper or switch is recommended to connect  RTS/DTR to UPDI/RESET and to allow firmware update.
 
-![](images/autoReset.gif)
+<p align="center">
+<img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/autoReset.gif>
+</p>
 
 
 ## Assembly and Setup
