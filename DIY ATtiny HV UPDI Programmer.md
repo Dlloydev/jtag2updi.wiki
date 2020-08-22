@@ -29,25 +29,23 @@ Note that a simple auto-reset circuit and firmware update (FW) jumper or switch 
 <p align="center">
 <img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/autoReset.gif>
 </p>
-
-
-## Assembly and Setup
+## Setup
 
 1. Install [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore/blob/master/Installation.md)
 
 2. In "Tools", select the board with optiboot, chip, port, programmer and configure the UPDI pin as Reset. 
 
-3. Use a HV UPDI Programmer connected directly to PA0, VCC and GND, then burn bootloader.
+3. Since this is a first time installation of the bootloader, remove the FW jumper. Now use a HV UPDI Programmer connected directly to PA0, VCC and GND and "Burn Bootloader".
 
-4. Connect serial port RX, TX  and the RTS/DTR signals to the programmer's MCU.
+4. Reinstall the FW jumper and connect serial RX, TX  and RTS/DTR signals to the programmer's MCU.
 
-6. Install the [HV Programmer Firmware](https://github.com/Dlloydev/jtag2updi) 
+6. Now you can use the serial port to Install the [HV Programmer Firmware](https://github.com/Dlloydev/jtag2updi) :
 
    ●  Click on the green "Clone or download" button, then select "Download ZIP".
 
    ●  Unzip this file in a folder on your PC, then open the sketch "jtag2.updi.ino" into the Arduino IDE.
 
-   ●  Select  Sketch > Upload, then disconnect  the RTS/DTR signal. 
+   ●  Select  Sketch > Upload, then disconnect the FW jumper. 
 
 
 You can now use the ATtiny HV UPDI Programmer to "Burn Bootloader" or to "Upload Using Programmer" to the ATtiny target MCU using the Arduino IDE.  Make sure to choose the appropriate board, chip and port setting for the target.
