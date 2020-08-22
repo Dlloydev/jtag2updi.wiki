@@ -63,8 +63,8 @@ No full schematic provided as you may want to create your own custom board or pr
 | Jumper        | Mode | PA0 Configurations | HV Pulse | Power Cycle |
 | ------------- | ---- | ------------------ | -------- | ----------- |
 | REMOVED (GND) | UPDI | UPDI               | NO       | NO          |
-| 1-2  (2.5V)   | HV   | UPDI, RESET        | YES      | NO          |
-| 2-3  (5V)     | PCHV | UPDI, RESET, GPIO  | YES      | YES         |
+| 2-3  (2.5V)   | HV   | UPDI, RESET        | YES      | NO          |
+| 1-2  (5V)     | PCHV | UPDI, RESET, GPIO  | YES      | YES         |
 
 
 
