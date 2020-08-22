@@ -13,7 +13,7 @@ This HV programmer will allow using the additional configuration settings for th
 | ---- | ---- | -------------------- | ----------------------------------- |
 | 1    | 1    | ---                  | Solderless Breadboard               |
 | 2    | 1    | A000005              | Arduino Nano (or UNO or Pro Mini)   |
-| 3    | 1    | ST662ABD-TR          | 5V to 12V Converter, 30mA           |
+| 3    | 1    | LTC1262CN8           | 5V to 12V Converter, 30mA           |
 | 4    | 1    | SFH615A-3            | Opto-isolator, 100-200% CTR         |
 | 5    | 1    | 1N5817               | Schottky Diode, 20V, 1A             |
 | 6    | 1    | 470Ω                 | Resistor                            |
