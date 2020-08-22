@@ -29,7 +29,7 @@ Note that a simple auto-reset circuit and firmware update (FW) jumper or switch 
 <p align="center">
 <img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/autoReset.gif>
 </p>
-## Setup
+## Firmware Installation
 
 1. Install [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore/blob/master/Installation.md)
 
