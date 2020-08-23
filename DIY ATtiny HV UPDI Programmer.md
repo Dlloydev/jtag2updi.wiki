@@ -8,7 +8,7 @@ This programmer has all the features of the Nano HV UPDI Programmer but doesn't 
 
 
 
-### Pinouts
+### Pinout Diagrams
 
 |                    Click image to enlarge                    |
 | :----------------------------------------------------------: |
@@ -17,13 +17,34 @@ This programmer has all the features of the Nano HV UPDI Programmer but doesn't 
 
 
 
-### Bill of Materials (example) 
+### Pinout Description
+
+| Pin  | Name             | Type                | Description                                                  |
+| ---- | ---------------- | ------------------- | ------------------------------------------------------------ |
+| PA0  | UPDI/RESET       | Bidirectional/Input | Factory UPDI programming and Reset input, pullup enabled     |
+| PA1  | Mode             | Input               | Mode selection, 8-bit ADC, floating input                    |
+| PA2  | Power Switch     | Output              | Enable for power switch controlling target power cycle, active high |
+| PA3  | CPP/HV Enable    | Output              | Charge pump power, normally low, high during HV UPDI enable pulse |
+| PA4  | CP1 charge pump* | Output              | Charge pump Clock 1, 413kHz during UPDI enable               |
+| PA5  | CP2 charge pump* | Output              | Charge pump Clock 2, 413kHz during UPDI enable               |
+| PA6  | CPS charge pump* | Output              | Charge pump shutdown, normally high, low during UPDI enable pulse |
+| PA7  | LED BUILTIN      | Output              | Active during programming and pulses upon release of reset   |
+| PB0  | UPDI target      | Bidirectional       | Target UPDI programming                                      |
+| PB1  | HVLED            | Output              | Pulses high during UPDI enable 12V pulse                     |
+| PB2  | TX               | Output              | USB to serial communication to PC, TTL logic levels          |
+| PB3  | RX               | Input               | USB to serial communication to PC, TTL logic levels          |
+
+*Not available on ATtiny1604 and ATtint1614 (spare pin)
+
+
+
+### Components for Testing and Development (example) 
 
 | Item | Qty  | Part Number                                                  | Description                                                  |
 | ---- | ---- | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | 1    | 1    | [ATtiny1614/1604 dev board](https://www.tindie.com/products/drazzy/attiny16141604-dev-board-arduino-compatible/) | Arduino compatible development/breakout board with optiboot and auto-reset circuit. |
 | 2    | 1    | Serial Adapter                                               | Serial adapter (5V) with DTR or RTS signal                   |
-| 3    | 1    | [Arduino Nano HV UPDI Programmer PCB for tinyAVR 0/1](https://www.tindie.com/products/dlloyd/arduino-nano-hv-updi-programmer-for-tinyavr-01/) | Circuit board providing 12V charge pump circuit, HV LED, mode select jumper (3 modes) and 3-pin target interface. |
+| 3    | 1    | [Arduino Nano HV UPDI Programmer PCB for tinyAVR 0/1](https://www.tindie.com/products/dlloyd/arduino-nano-hv-updi-programmer-for-tinyavr-01/) | Circuit board providing 12V charge pump circuit, HV LED, mode select jumper (3 modes) and 3-pin target UPDI interface. |
 | 4    | 1    | [MIC2005A-1YM5](https://ww1.microchip.com/downloads/en/DeviceDoc/mic20xx.pdf) | High-side power switch, active high enable (requires SOT23-5 adapter) |
 
 
