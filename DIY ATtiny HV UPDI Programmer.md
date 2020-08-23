@@ -74,6 +74,15 @@ No full schematic provided as you may want to create your own custom board or pr
 <img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/HVUPDI.gif>
 </p>
 
+
+### Power Cycle
+
+<p align="center">
+<img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/PowerCycle.gif>
+</p>
+
+
+
 ### Firmware Installation
 
 1. Install [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore/blob/master/Installation.md)

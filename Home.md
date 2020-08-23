@@ -20,13 +20,13 @@ At the time of writing, there doesn't exist dedicated HV UPDI programming hardwa
 
 ## Compare
 
-| HV UPDI Programmer                 |       Arduino Nano        |                DIY ATtiny                |             DIY Nano             |
-| ---------------------------------- | :-----------------------: | :--------------------------------------: | :------------------------------: |
-| **Feature**                        | ![](images/NanoHVpcb.jpg) | ![](images/ATtiny16x4PinoutSmall200.gif) | ![](images/NanoHVbreadboard.jpg) |
-| Target Voltage                     |            5V             |                    5V                    |                5V                |
-| Programmer's MCU                   |     ATmega328P, 16MHz     |            Attiny 0/1, 16MHz             |        ATmega328P, 16MHz         |
-| MCU Board Required                 |    Yes (Arduino Nano)     |                    No                    |        Yes (Arduino Nano)        |
-| Operating Modes                    |      UPDI, HV, PCHV       |              UPDI, HV, PCHV              |          UPDI, HV, PCHV          |
-| Max Target Current for Power Cycle |         60-80 mA          |  User Defined  (High Side Power Switch)  |             60-80 mA             |
-| 5V to 12V Converter                | Dickson Charge Pump, 10mA |            ST662ABD-TR, 30mA             |         LTC1262CN8, 30mA         |
+| HV UPDI Programmer                 |     1.  Arduino Nano      |                        2.  DIY ATtiny                        |           3.  DIY Nano           |
+| ---------------------------------- | :-----------------------: | :----------------------------------------------------------: | :------------------------------: |
+| **Feature**                        | ![](images/NanoHVpcb.jpg) |           ![](images/ATtiny16x4PinoutSmall200.gif)           | ![](images/NanoHVbreadboard.jpg) |
+| Target Voltage                     |            5V             |                              5V                              |                5V                |
+| Programmer's MCU                   |     ATmega328P, 16MHz     |                      Attiny 0/1, 16MHz                       |        ATmega328P, 16MHz         |
+| MCU Board Required                 |    Yes (Arduino Nano)     |                              No                              |        Yes (Arduino Nano)        |
+| Operating Modes                    |      UPDI, HV, PCHV       |                        UPDI, HV, PCHV                        |          UPDI, HV, PCHV          |
+| Max Target Current for Power Cycle |         60-80 mA          | [MIC2005A-1YM5](http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en579487) (500mA) |             60-80 mA             |
+| 5V to 12V Converter                | Dickson Charge Pump, 10mA |                      ST662ABD-TR, 30mA                       |         LTC1262CN8, 30mA         |
 
