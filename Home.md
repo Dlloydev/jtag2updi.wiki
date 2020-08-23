@@ -10,23 +10,15 @@ The HV UPDI programmers here are open source hardware designed to work with the 
 
 At the time of writing, there doesn't exist dedicated HV UPDI programming hardware designed for these tinyAVRs while using the Arduino IDE.  This type of programmer will open up possibilities for utilizing the UPDI/Reset/GPIO pin (PA0) in your design for various purposes, while alleviating the fear of getting locked out from the MCU.
 
-## Options
-
-## 1.  [Arduino Nano HV UPDI programmer](https://github.com/Dlloydev/jtag2updi/wiki/Arduino-Nano-HV-UPDI-Programmer)
-
-## 2.  [DIY ATtiny HV UPDI programmer](https://github.com/Dlloydev/jtag2updi/wiki/DIY-ATtiny-HV-UPDI-Programmer)
-
-## 3.  [DIY Nano HV UPDI programmer](https://github.com/Dlloydev/jtag2updi/wiki/DIY-HV-UPDI-Programmer)
-
 ## Compare
 
-| HV UPDI Programmer                 |     1.  Arduino Nano      |                        2.  DIY ATtiny                        |           3.  DIY Nano           |
-| ---------------------------------- | :-----------------------: | :----------------------------------------------------------: | :------------------------------: |
-| **Feature**                        | ![](images/NanoHVpcb.jpg) |           ![](images/ATtiny16x4PinoutSmall200.gif)           | ![](images/NanoHVbreadboard.jpg) |
-| Target Voltage                     |            5V             |                              5V                              |                5V                |
-| Programmer's MCU                   |     ATmega328P, 16MHz     |                      Attiny 0/1, 16MHz                       |        ATmega328P, 16MHz         |
-| MCU Board Required                 |    Yes (Arduino Nano)     |                              No                              |        Yes (Arduino Nano)        |
-| Operating Modes                    |      UPDI, HV, PCHV       |                        UPDI, HV, PCHV                        |          UPDI, HV, PCHV          |
-| Max Target Current for Power Cycle |         60-80 mA          | [MIC2005A-1YM5](http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en579487) (500mA) |             60-80 mA             |
-| 5V to 12V Converter                | Dickson Charge Pump, 10mA |                      ST662ABD-TR, 30mA                       |         LTC1262CN8, 30mA         |
+| HV UPDI Programmer                 | 1.  [Arduino Nano](https://github.com/Dlloydev/jtag2updi/wiki/Arduino-Nano-HV-UPDI-Programmer) | 2.  [DIY ATtiny](https://github.com/Dlloydev/jtag2updi/wiki/DIY-ATtiny-HV-UPDI-Programmer) | 3.  [DIY Nano](https://github.com/Dlloydev/jtag2updi/wiki/DIY-HV-UPDI-Programmer) |
+| ---------------------------------- | :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
+| **Feature**                        |                  ![](images/NanoHVpcb.jpg)                   |           ![](images/ATtiny16x4PinoutSmall200.gif)           |               ![](images/NanoHVbreadboard.jpg)               |
+| Target Voltage                     |                              5V                              |                              5V                              |                              5V                              |
+| Programmer's MCU                   |                      ATmega328P (16MHz)                      | ATtiny1604, 1614, 1606, 1616, 3216, 1607, 1617 or 3217 (16MHz) |                      ATmega328P (16MHz)                      |
+| MCU Board Required                 |                      Yes (Arduino Nano)                      |                              No                              |                      Yes (Arduino Nano)                      |
+| Operating Modes                    |                        UPDI, HV, PCHV                        |                        UPDI, HV, PCHV                        |                        UPDI, HV, PCHV                        |
+| Max Target Current for Power Cycle |                       PORTC (60-80 mA)                       | [MIC2005A-1YM5](http://www.microchip.com/mymicrochip/filehandler.aspx?ddocname=en579487) (500mA) |                       PORTC (60-80 mA)                       |
+| 5V to 12V Converter                |                 Dickson Charge Pump, (10mA)                  | [ST662ABD-TR](https://www.mouser.ca/datasheet/2/389/cd00001164-1795567.pdf) (30mA) | [LTC1262CN8](https://www.analog.com/media/en/technical-documentation/data-sheets/1262fa.pdf) (30mA) |
 
