@@ -35,7 +35,7 @@ This programmer has all the features of the Nano HV UPDI Programmer but doesn't 
 | PB3  | RX               | Input               | USB to serial communication to PC, TTL logic levels          |
 | PB4  | CPS charge pump* | Output              | Charge pump shutdown, normally high, low during UPDI enable pulse |
 
-*For ATtiny1604 and ATtiny1614, CP1, CP2 and CPS are not available (PA4 and PA5 are spare pins).
+*For the ATtiny1604 and ATtiny1614 parts, CP1, CP2 and CPS are not available. This provides spare user pins. 
 
 
 
