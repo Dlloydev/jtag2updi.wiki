@@ -27,14 +27,15 @@ This programmer has all the features of the Nano HV UPDI Programmer but doesn't 
 | PA3  | CPP/HV Enable    | Output              | Charge pump power, normally low, high during HV UPDI enable pulse |
 | PA4  | CP1 charge pump* | Output              | Charge pump Clock 1, 413kHz during UPDI enable               |
 | PA5  | CP2 charge pump* | Output              | Charge pump Clock 2, 413kHz during UPDI enable               |
-| PA6  | CPS charge pump* | Output              | Charge pump shutdown, normally high, low during UPDI enable pulse |
+| PA6  | LED2             | Output              | Used to indicate NVM version, or as an additional debugging aid |
 | PA7  | LED BUILTIN      | Output              | Active during programming and pulses upon release of reset   |
 | PB0  | UPDI target      | Bidirectional       | Target UPDI programming                                      |
 | PB1  | HVLED            | Output              | Pulses high during UPDI enable 12V pulse                     |
 | PB2  | TX               | Output              | USB to serial communication to PC, TTL logic levels          |
 | PB3  | RX               | Input               | USB to serial communication to PC, TTL logic levels          |
+| PB4  | CPS charge pump* | Output              | Charge pump shutdown, normally high, low during UPDI enable pulse |
 
-*Not available on ATtiny1604 and ATtint1614 (spare pin)
+*For ATtiny1604 and ATtint1614, CP1, CP2 and CPS are not available (PA4 and PA5 are spare pins).
 
 
 
