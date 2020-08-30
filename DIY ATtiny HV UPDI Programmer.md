@@ -89,7 +89,15 @@ No full schematic provided as you may want to create your own custom board or pr
 
 ### HVUPDI
 
+Dickson Charge Pump with 3 stages, 2 clocks @413kHz, shutdown control and 12V zener.
+
 [![Click to enlarge](images/HVUPDI_1.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/HVUPDI_1.gif)
+
+
+
+Above circuit redrawn and including 100Ω current limiting resistors for MOSFET drain and gate.
+
+[![Click to enlarge](images/HVUPDI_1b.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/HVUPDI_1b.gif)
 
 
 
