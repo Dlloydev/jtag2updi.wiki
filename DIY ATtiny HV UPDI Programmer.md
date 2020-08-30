@@ -19,23 +19,20 @@ This programmer has all the features of the Nano HV UPDI Programmer but doesn't 
 
 ### Pinout Description
 
-| Pin  | Name             | Type                | Description                                                  |
-| ---- | ---------------- | ------------------- | ------------------------------------------------------------ |
-| PA0  | UPDI/RESET       | Bidirectional/Input | Factory UPDI programming and Reset input, pullup enabled     |
-| PA1  | Mode             | Input               | Mode selection, 8-bit ADC, floating input                    |
-| PA2  | Power Switch     | Output              | Enable for power switch controlling target power cycle, active high |
-| PA3  | CPP/HV Enable    | Output              | Charge pump power, normally low, high during HV UPDI enable pulse |
-| PA4  | CP1 charge pump* | Output              | Charge pump Clock 1, 413kHz during UPDI enable               |
-| PA5  | CP2 charge pump* | Output              | Charge pump Clock 2, 413kHz during UPDI enable               |
-| PA6  | LED2             | Output              | Used to indicate NVM version, or as an additional debugging aid |
-| PA7  | LED BUILTIN      | Output              | Active during programming and pulses upon release of reset   |
-| PB0  | UPDI target      | Bidirectional       | Target UPDI programming                                      |
-| PB1  | HVLED            | Output              | Pulses high during UPDI enable 12V pulse                     |
-| PB2  | TX               | Output              | USB to serial communication to PC, TTL logic levels          |
-| PB3  | RX               | Input               | USB to serial communication to PC, TTL logic levels          |
-| PB4  | CPS charge pump* | Output              | Charge pump shutdown, normally high, low during UPDI enable pulse |
-
-*For the ATtiny1604 and ATtiny1614 parts, CP1, CP2 and CPS are not available. This provides spare user pins. 
+| Pin  | Name            | Type                | Description                                                  |
+| ---- | --------------- | ------------------- | ------------------------------------------------------------ |
+| PA0  | UPDI/RESET      | Bidirectional/Input | Factory UPDI programming and Reset input, pullup enabled     |
+| PA1  | Mode            | Input               | Mode selection, 8-bit ADC, floating input                    |
+| PA2  | Power Switch    | Output              | Enable for power switch controlling target power cycle, active high |
+| PA3  | CPP/HV Enable   | Output              | Charge pump power, normally low, high during HV UPDI enable pulse |
+| PA4  | CP1 charge pump | Output              | Charge pump Clock 1, 413kHz during UPDI enable               |
+| PA5  | CP2 charge pump | Output              | Charge pump Clock 2, 413kHz during UPDI enable               |
+| PA6  | LED2/HVLED      | Output              | Used to indicate NVM version or UPDI enable 12V pulse        |
+| PA7  | LED BUILTIN     | Output              | Active during programming and pulses upon release of reset   |
+| PB0  | UPDI target     | Bidirectional       | Target UPDI programming                                      |
+| PB1  | CPS charge pump | Output              | Charge pump shutdown, normally high, low during UPDI enable pulse |
+| PB2  | TX              | Output              | USB to serial communication to PC, TTL logic levels          |
+| PB3  | RX              | Input               | USB to serial communication to PC, TTL logic levels          |
 
 
 
@@ -92,9 +89,16 @@ No full schematic provided as you may want to create your own custom board or pr
 
 ### HVUPDI
 
+[![Click to enlarge](images/HVUPDI_1.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/HVUPDI_1.gif)
+
+
+
+Using a charge pump IC can free up 3 pins on the programmer, but the IC is more costly than the programmer's MCU.
+
 <p align="center">
-<img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/HVUPDI.gif>
+<img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/HVUPDI_2.gif>
 </p>
+
 
 
 ### Power Cycle
