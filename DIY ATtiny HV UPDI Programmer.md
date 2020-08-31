@@ -89,19 +89,11 @@ No full schematic provided as you may want to create your own custom board or pr
 
 ### HVUPDI
 
-Dickson Charge Pump with 3 stages, 2 clocks @413kHz, shutdown control and 12V zener.
-
-[![Click to enlarge](images/HVUPDI_1.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/HVUPDI_1.gif)
+New Dickson Charge Pump and HVUPDI control circuit coming soon...
 
 
 
-Above circuit redrawn and including 100Ω current limiting resistors for MOSFET drain and gate.
-
-[![Click to enlarge](images/HVUPDI_1b.gif)](https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/HVUPDI_1b.gif)
-
-
-
-Using a charge pump IC can free up 3 pins on the programmer, but the IC is more costly than the programmer's MCU.
+Alternatively, a charge pump IC can free up a few pins on the programmer, but it's more costly than the programmer's MCU.
 
 <p align="center">
 <img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/HVUPDI_2.gif>
