@@ -8,17 +8,17 @@ The HV UPDI programmers here are open source hardware and work with the [megaTin
 
 ### What makes this special?
 
-This type of programmer will open up possibilities for utilizing the UPDI/Reset/GPIO pin (PA0) in your design for various purposes, while alleviating the fear of getting locked out from the MCU.
+A HV programmer will open up possibilities for utilizing the UPDI/Reset/GPIO pin (PA0) in your design for various purposes, while alleviating the fear of getting locked out from the MCU.
 
 ## Compare
 
-| HV UPDI Programmer                 | 1.  [Arduino Nano](https://github.com/Dlloydev/jtag2updi/wiki/Arduino-Nano-HV-UPDI-Programmer) | 2.  [DIY ATtiny](https://github.com/Dlloydev/jtag2updi/wiki/DIY-ATtiny-HV-UPDI-Programmer) | 3.  [DIY Nano](https://github.com/Dlloydev/jtag2updi/wiki/DIY-HV-UPDI-Programmer) |
-| ---------------------------------- | :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
-| **Feature**                        |                  ![](images/NanoHVpcb.jpg)                   |           ![](images/ATtiny16x4PinoutSmall200.gif)           |               ![](images/NanoHVbreadboard.jpg)               |
-| Target Voltage                     |                              5V                              |                              5V                              |                              5V                              |
-| Programmer's MCU                   |                      ATmega328P (16MHz)                      | ATtiny1604, 1614, 1606, 1616, 3216, 1607, 1617 or 3217 (16MHz) |                      ATmega328P (16MHz)                      |
-| MCU Board Required                 |                      Yes (Arduino Nano)                      |                              No                              |                      Yes (Arduino Nano)                      |
-| Operating Modes                    |                        UPDI, HV, PCHV                        |                        UPDI, HV, PCHV                        |                        UPDI, HV, PCHV                        |
-| Max Target Current for Power Cycle |                       PORTC (60-80 mA)                       |             High Side Power Switch, User Defined             |                       PORTC (60-80 mA)                       |
-| 5V to 12V Converter                |                 Dickson Charge Pump, (10mA)                  |                         User defined                         | [LTC1262CN8](https://www.analog.com/media/en/technical-documentation/data-sheets/1262fa.pdf) (30mA) |
+| HV UPDI Programmer                 | 1.  [Arduino Nano](https://github.com/Dlloydev/jtag2updi/wiki/Arduino-Nano-HV-UPDI-Programmer) | 2.  [DIY ATmega4809](https://github.com/Dlloydev/jtag2updi/wiki/DIY-ATmega4809-HV-UPDI-Programmer) | 3.  [DIY ATtiny](https://github.com/Dlloydev/jtag2updi/wiki/DIY-ATtiny-HV-UPDI-Programmer) | 4.  [DIY Nano](https://github.com/Dlloydev/jtag2updi/wiki/DIY-HV-UPDI-Programmer) |
+| ---------------------------------- | :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
+| **Feature**                        |                  ![](images/NanoHVpcb.jpg)                   |            ![](images/ATmega0_28pinSmall200.gif)             |           ![](images/ATtiny16x4PinoutSmall200.gif)           |               ![](images/NanoHVbreadboard.jpg)               |
+| Target Voltage                     |                              5V                              |                              5V                              |                              5V                              |                              5V                              |
+| Programmer's MCU                   |                      ATmega328P (16MHz)                      | ATmega4809, ATmega4808, ATmega3209, ATmega3208, ATmega1609, ATmega1608, ATmega809 or ATmega808 (16MHz) | ATtiny1604, 1614, 1606, 1616, 3216, 1607, 1617 or 3217 (16MHz) |                      ATmega328P (16MHz)                      |
+| MCU Board Required                 |                      Yes (Arduino Nano)                      |                              No                              |                              No                              |                      Yes (Arduino Nano)                      |
+| Operating Modes                    |                        UPDI, HV, PCHV                        |                        UPDI, HV, PCHV                        |                        UPDI, HV, PCHV                        |                        UPDI, HV, PCHV                        |
+| Max Target Current for Power Cycle |                       PORTC (60-80 mA)                       |     PORTD (60-80 mA) or external High Side Power Switch      |             High Side Power Switch, User Defined             |                       PORTC (60-80 mA)                       |
+| 5V to 12V Converter                |                 Dickson Charge Pump, (10mA)                  |                         User defined                         |                         User defined                         | [LTC1262CN8](https://www.analog.com/media/en/technical-documentation/data-sheets/1262fa.pdf) (30mA) |
 
