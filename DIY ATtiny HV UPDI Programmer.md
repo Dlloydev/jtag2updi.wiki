@@ -2,9 +2,7 @@
 
 ### Introduction
 
-The updated jtag2updi firmware supports using an ATtiny1604, 1614, 1606, 1616, 3216, 1607, 1617 or 3217 as a HV UPDI programmer.  Just use a  breakout board or development board for the host MCU. Use any 5V USB serial adapter having an RTS or DTR signal to allow a firmware update of the programmer.
-
-This programmer has all the features of the Nano HV UPDI Programmer but doesn't require an Arduino add-on board for the MCU. The power-cycle feature requires an external power switch.
+The firmware here supports using an ATtiny1604, 1614, 1606, 1616, 3216, 1607, 1617 or 3217 as a HV UPDI programmer.  Just use a  breakout board or development board for the host MCU. If you use any 5V USB serial adapter or IC with an RTS or DTR signal, an auto reset circuit and use a bootloader option in megaTinyCore, you'll be able to use the ATtiny HV programmer like a regular Arduino board to upload sketches to the target or update the programmer's firmware.
 
 
 
@@ -56,16 +54,16 @@ No full schematic provided as you may want to create your own custom board or pr
 <p align="center">
 <img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/JPA0.gif>
 </p>
-
+In the above circuit, an external resistor pullup is not required because the ATtiny's PA0 pin has an internal pullup (typical 35K). When RTS/DTR returns high, the clamping diode clamps the 10V spike from the capacitor preventing any unwanted mode change of PA0. The capacitor provides a one-shot pulse for a quick and reliable programming sequence. The reset button/resistor is optional and depends on your requirements.
 
 ### Firmware Switch
 
 
 | JPA0    | FUNCTION                                                     |
 | ------- | ------------------------------------------------------------ |
-| REMOVED | Normal operation, PA0 used as reset pin for pushbutton control. The 470Ω resistor protects PA0 from being inadvertently shorted for the functions below. |
-| 1-2     | RTS/DTR auto-reset connected, used when updating firmware using serial. An external resistor pullup is not required because the ATtiny's PA0 pin has an internal pullup (typical 35K). When RTS/DTR returns high, the clamping diode clips the 10V spike from the capacitor. This prevents unwanted mode change of PA0 to UPDI mode. The capacitor provides a one-shot pulse for a quick and reliable programming sequence. |
-| 2-3     | UPDI, factory programming using HV programmer. This resolves the "Chicken and Egg Problem". |
+| REMOVED | Normal operation for uploading sketches to the target.       |
+| 1-2     | The RTS/DTR auto-reset circuit is connected. Used when updating firmware using a serial connection. |
+| 2-3     | Used when updating firmware with another HV UPDI programmer. |
 
 
 
@@ -89,19 +87,16 @@ No full schematic provided as you may want to create your own custom board or pr
 
 ### HVUPDI
 
-New Dickson Charge Pump and HVUPDI control circuit coming soon...
-
-
-
-Alternatively, a charge pump IC can free up a few pins on the programmer, but it's more costly than the programmer's MCU.
+For 12V power, a charge pump IC can free up a few pins on the programmer.  An alternative method would be using a switching DC-DC boost converter.
 
 <p align="center">
 <img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/HVUPDI_2.gif>
 </p>
 
 
-
 ### Power Cycle
+
+A high side power switch IC could be used for target power cycle.  An alternative method would be using a high side MOSFET switching circuit.
 
 <p align="center">
 <img src=https://raw.githubusercontent.com/wiki/Dlloydev/jtag2updi/images/PowerCycle.gif>
@@ -113,7 +108,7 @@ Alternatively, a charge pump IC can free up a few pins on the programmer, but it
 
 1. Install [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore/blob/master/Installation.md)
 
-2. In "Tools", select the board with optiboot, chip, port, programmer and configure the UPDI pin as Reset. 
+2. In "Tools", select the board with optiboot option, chip, port, programmer and configure the UPDI pin as Reset. 
 
 3. Since this is a first time installation of the bootloader, remove the FW jumper. Now use a HV UPDI Programmer connected directly to PA0, VCC and GND and "Burn Bootloader".
 
@@ -128,5 +123,5 @@ Alternatively, a charge pump IC can free up a few pins on the programmer, but it
    ●  Select  Sketch > Upload, then disconnect the FW jumper. 
 
 
-You can now use the ATtiny HV UPDI Programmer to "Burn Bootloader" or to "Upload Using Programmer" to the ATtiny target MCU using the Arduino IDE.  Make sure to choose the appropriate board, chip and port setting for the target.
+You can now use the ATtiny HV UPDI Programmer to "Burn Bootloader" or to "Upload Using Programmer" to the target MCU using the Arduino IDE.  Make sure to choose the appropriate board, chip and port setting for the target.
 
