@@ -1,6 +1,6 @@
 
 
-### Coming soon ...
+### Introduction
 
 The firmware here supports using MCUs in the ATmega4809 Product Family as a HV UPDI programmer. This includes the ATmega4809, ATmega4808, ATmega3209, ATmega3208, ATmega1609, ATmega1608, ATmega809 and ATmega808 devices. Just use a  breakout board or development board for the host MCU. If you use any 5V USB serial adapter or IC with an RTS or DTR signal, an auto reset circuit and use a bootloader option in megaTinyCore, you'll be able to use the HV programmer like a regular Arduino board to upload sketches to the target or update the programmer's firmware.
 
