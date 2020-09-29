@@ -69,23 +69,35 @@ You can now use the Nano HV programmer to "Burn Bootloader" or to "Upload Using 
 
 **Status Led Operation:**
 
-Red and yellow LEDs are ON when in programming mode.  On startup, the yellow LED will indicate overload status. When the programming mode is set to HV or PCHV, a bright blue LED will flash to show the HV pulse during programming of the target.
+Red and yellow LEDs are ON when in programming mode.  On startup, the yellow LED will indicate overload status. It also indicates a failed programming session if it remains on. When the programming mode is set to HV or PCHV, a bright blue LED will flash to show the HV pulse during programming of the target.
 
 **OVL Sense:**
 
 On startup, the OVL sense analog input (A6) will be checked. If the voltage on A0-A5 (target power) has dipped below 90% (4.5V), then the yellow LED will indicate overload status by blinking at 4Hz. The user will then need to correct the problem and press reset to clear.
 
+**Target Power:**
+
+This is normally provided through the UPDI 3-pin header on the pin labelled T5V. The current limit is about 60mA and the voltage will normally be about 4.8V since its being sourced by PORTC on the programmer. If your target device requires more power, there's a 5V pin available in the 6-pin header. Using the 5V pin for power will only mean loss of the auto power-cycle feature, but this could easily be done manually.
+
+**Reset Button:**
+
+Resets the programmer and OVL status. It can also be used to provide a manual power-cycle to the target device when using the T5V pin.
+
 **UPDI Mode:**
 
-This mode would be used when the UPDI pin is configured as UPDI or for any target device that isn't HV tolerant.  
+Used when the UPDI pin is configured as UPDI. Also used for any target device that isn't HV UPDI tolerant.  
 
 **HV Mode:**
 
-This mode applies the 12V UPDI enable sequence (HV pulse) at the start of the programming sequence. This temporarily reconfigures the UPDI/Reset pin to UPDI mode which will remain in this state until the next POR. This allows programming to occur when the pin is configured as Reset. A power on reset (POR) needs to occur for any fuse setting changes to take effect.
+Normally used when the UPDI pin is configured as reset. If used while the pin is configured as UPDI, it may require a second programming attempt for success.
+
+This mode applies the 12V UPDI enable sequence (HV pulse) at power up and at the start of each programming sequence. This reconfigures the UPDI/Reset pin to UPDI mode which will remain in this state until the next POR. This allows programming to occur when the pin is configured as Reset or GPIO. A power on reset (POR) needs to occur for any fuse setting changes to take effect.
 
 **PCHV Mode:**
 
-Power Cycle High Voltage mode (PCHV) will initiate a power cycle and HV pulse at the start of the programming sequence. At the end of the sequence, a second power cycle will occur which causes any new fuse setting to take effect. The power cycle OFF duration has been set to 10ms. This mode would be used when the UPDI/Reset pin is configured as Reset or as GPIO.
+Normally used when the UPDI pin is configured as reset or GPIO. If used while the pin is configured as UPDI, it may require a second programming attempt for success.
+
+Power Cycle High Voltage mode (PCHV) will initiate a power cycle and HV pulse at the start of the programming sequence. At the end of the sequence, a second power cycle will occur which causes any new fuse setting to take effect. The power cycle OFF duration has been set to 115ms.
 
 **Write Protect (WP):**
 
