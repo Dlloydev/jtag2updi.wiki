@@ -46,8 +46,11 @@ No full schematic provided as you may want to create your own custom board or pr
 1. Install [megaCoreX](https://github.com/MCUdude/MegaCoreX) (follow their installation instructions)
 
 2. In Arduino "Tools", select the board settings as shown:
-   ![ATmega4809setup](images/ATmega4809setup.gif) 
-
+   
+###### ![ATmega4809setup](images/ATmega4809setup.gif) 
+   
+   
+   
 3. Connect a UPDI programmer to the Firmware Header and install the auto-reset capacitor.
 
 4. Run "Burn Bootloader"
