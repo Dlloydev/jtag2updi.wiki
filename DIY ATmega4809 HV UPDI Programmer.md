@@ -48,9 +48,9 @@ No full schematic provided as you may want to create your own custom board or pr
 2. In Arduino "Tools", select the board settings as shown:
    
 ###### ![ATmega4809setup](images/ATmega4809setup.gif) 
+
    
-   
-   
+
 3. Connect a UPDI programmer to the Firmware Header and install the auto-reset capacitor.
 
 4. Run "Burn Bootloader"
@@ -63,7 +63,7 @@ No full schematic provided as you may want to create your own custom board or pr
 
    ●  Select  Sketch > Upload using Programmer, then disconnect the auto-reset capacitor. 
 
-You can now use the HV UPDI Programmer to "Burn Bootloader" or to "Upload" to the target MCU using the serial port.  Make sure to choose the appropriate board, chip and port setting for the target device.
+You can now use the HV UPDI Programmer to "Burn Bootloader" or to "Upload using Programmer" to the target MCU using the serial port.  Make sure to choose the appropriate board, chip and port setting for the target device.
 
 
 
