@@ -41,26 +41,77 @@ The firmware here supports using MCUs in the ATmega4809 Product Family as a HV U
 No full schematic provided as you may want to create your own custom board or prototype. Refer to the schematics and datasheets provided with your chosen components.  See the [DIY ATtiny HV UPDI programmer](https://github.com/Dlloydev/jtag2updi/wiki/DIY-ATtiny-HV-UPDI-Programmer) page for additional circuit examples.
 
 
+### Firmware Installation:
 
+1. Install [megaCoreX](https://github.com/MCUdude/MegaCoreX) (follow their installation instructions)
 
-### Firmware Installation
+2. In Arduino "Tools", select the board settings as shown:
+   ![ATmega4809setup](images/ATmega4809setup.gif) 
 
-1. Install [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore/blob/master/Installation.md)
+3. Connect a UPDI programmer to the Firmware Header and install the auto-reset capacitor.
 
-2. In "Tools", select the board with optiboot option, chip, port, programmer and configure the UPDI pin as Reset. 
+4. Run "Burn Bootloader"
 
-3. Since this is a first time installation of the bootloader, remove the FW jumper. Now use a HV UPDI Programmer connected directly to PA0, VCC and GND and "Burn Bootloader".
-
-4. Reinstall the FW jumper and connect serial RX, TX  and RTS/DTR signals to the programmer's MCU.
-
-6. Now you can use the serial port to Install the [HV Programmer Firmware](https://github.com/Dlloydev/jtag2updi) 
+5. Get the  [HV Programmer Firmware](https://github.com/Dlloydev/jtag2updi) 
 
    ●  Click on the green "Clone or download" button, then select "Download ZIP".
 
    ●  Unzip this file in a folder on your PC, then open the sketch "jtag2.updi.ino" into the Arduino IDE.
 
-   ●  Select  Sketch > Upload, then disconnect the FW jumper. 
+   ●  Select  Sketch > Upload using Programmer, then disconnect the auto-reset capacitor. 
+
+You can now use the HV UPDI Programmer to "Burn Bootloader" or to "Upload" to the target MCU using the serial port.  Make sure to choose the appropriate board, chip and port setting for the target device.
 
 
-You can now use the HV UPDI Programmer to "Burn Bootloader" or to "Upload Using Programmer" to the target MCU using the Arduino IDE.  Make sure to choose the appropriate board, chip and port setting for the target.
 
+### ATmega4809 HV UPDI Programmer (Breadboard)
+
+
+
+![ATmega4809breadboard](images/ATmega4809breadboard.gif)
+
+##### 1.  Target Header
+
+- Pins top to bottom are UPDI target, GND, T5V (PORTD with power cycle)
+- Need to remove auto-reset capacitor.
+
+##### 2.  Opto Isolator
+
+##### 3.  Target Header
+
+- Pins left to right are UPDI target, 5V (USB), GND
+- Need to remove auto-reset capacitor.
+
+##### 4.  12V Charge Pump IC
+
+##### 5.  LED Indicators
+
+- Top LED: LED_BUILTIN (Programing Activity and Target OVL Status)
+- Bottom LED: HV Pulse
+
+##### 6.  UPDI target HV protection diode
+
+- Schottky (1N5817)
+
+##### 7.  Firmware Header
+
+- Pins left to right are UPDI, 5V (USB), GND
+- Need to install auto-reset capacitor
+
+##### 8.  Mode
+
+- Jumper 1-2 = PCHV mode (shown)
+- Jumper 2-3 = HV mode
+- Jumper removed = UPDI mode
+
+##### 9.  Auto Reset Capacitor 
+
+##### 10.  CH340 Serial Module
+
+Pins 1-5 (top to bottom) are:
+
+1. DTR
+2. RX
+3. TX
+4. 5V
+5. 3.3V
