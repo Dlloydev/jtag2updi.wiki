@@ -40,7 +40,9 @@ The Nano HV UPDI programmer will allow using the additional configuration settin
    
    ●  Click on the green "Clone or download" button, then select "Download ZIP".
    
-   ●  Unzip this file in a folder on your PC, then load the sketch "jtag2.updi.ino" into the Arduino IDE.
+   ●  Unzip this file in a folder on your PC, then rename the **jtag2updi-master** folder to **jtag2updi** 
+   
+   ●  In the Arduino IDE, open the sketch "jtag2updi.ino" 
    
    ●  Remove the Write Protect jumper from the programmer.
    
