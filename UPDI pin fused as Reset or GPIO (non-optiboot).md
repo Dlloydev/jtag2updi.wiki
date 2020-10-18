@@ -38,25 +38,28 @@ CAUTION: This procedure assumes you are using a HV UPDI programmer. </b></p>
 | C8        | 11001000     | Reset             | not retained |
 | C0        | 11000000     | GPIO              | not retained |
 
-Upload this sketch to verify the new PA0 configuration with an LED connected to pin PA7:
+Upload this sketch to verify the new PA0 configuration:
 
 ```
+#define LED_PIN PIN7_bm
+#define LED_PORT PORTA
+
 void setup() {
-  PORTA.DIRSET |= PIN7_bm;
+  LED_PORT.DIRSET = LED_PIN;
 }
 
 void loop() {
-  if ((FUSE.SYSCFG0 & FUSE_RSTPINCFG_gm) == RSTPINCFG_UPDI_gc) {               // UPDI mode
-    ((millis() >> 7) & 15) ? PORTA.OUTCLR = PIN7_bm : PORTA.OUTSET = PIN7_bm;  // LED blinks at 0.5Hz
+  if ((FUSE.SYSCFG0 & FUSE_RSTPINCFG_gm) == RSTPINCFG_UPDI_gc) {                     // UPDI mode
+    ((millis() >> 7) & 15) ? LED_PORT.OUTCLR = LED_PIN : LED_PORT.OUTSET = LED_PIN;  // LED blinks at 0.5Hz
   }
-  else if ((FUSE.SYSCFG0 & FUSE_RSTPINCFG_gm) == RSTPINCFG_RST_gc) {           // Reset mode
-    ((millis() >> 5) & 15) ? PORTA.OUTCLR = PIN7_bm : PORTA.OUTSET = PIN7_bm;  // LED blinks at 2Hz
+  else if ((FUSE.SYSCFG0 & FUSE_RSTPINCFG_gm) == RSTPINCFG_RST_gc) {                 // Reset mode
+    ((millis() >> 5) & 15) ? LED_PORT.OUTCLR = LED_PIN : LED_PORT.OUTSET = LED_PIN;  // LED blinks at 2Hz
   }
-  else if ((FUSE.SYSCFG0 & FUSE_RSTPINCFG_gm) == RSTPINCFG_GPIO_gc) {          // GPIO mode
-    ((millis() >> 3) & 15) ? PORTA.OUTCLR = PIN7_bm : PORTA.OUTSET = PIN7_bm;  // LED blinks at 8Hz
+  else if ((FUSE.SYSCFG0 & FUSE_RSTPINCFG_gm) == RSTPINCFG_GPIO_gc) {                // GPIO mode
+    ((millis() >> 3) & 15) ? LED_PORT.OUTCLR = LED_PIN : LED_PORT.OUTSET = LED_PIN;  // LED blinks at 8Hz
   }
-  else {                                                                       // Invalid setting
-    PORTA.OUTSET = PIN7_bm;                                                    // LED remains ON
+  else {                                                                             // Invalid setting
+    LED_PORT.OUTSET = LED_PIN;                                                       // LED remains ON
   }
 }
 ```
