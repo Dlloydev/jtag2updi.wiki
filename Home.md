@@ -4,7 +4,7 @@
 
 The tinyAVR® [0 series](https://www.microchip.com/design-centers/8-bit/avr-mcus/device-selection/attiny1607) and [1-series](https://www.microchip.com/design-centers/8-bit/avr-mcus/device-selection/attiny3217) are programmed through the Unified Program and Debug Interface (UPDI) that uses the UPDI/reset pin. This pin is both multi-functional and high voltage tolerant. If configured as Reset or GPIO, a 12V enable sequence is needed to place it in UPDI mode to allow programming.
 
-The HV UPDI programmers here are open source hardware and work with the [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore)  and the [Arduino IDE](https://www.arduino.cc/en/Main/Software). They're low cost, easy to use and don't interfere with the normal workflow in Arduino.
+The HV UPDI programmers here are open source hardware and work with the [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore)  or [DxCore](https://github.com/SpenceKonde/DxCore) and the [Arduino IDE](https://www.arduino.cc/en/Main/Software). They're low cost, easy to use and don't interfere with the normal workflow in Arduino.
 
 ### What makes this special?
 
