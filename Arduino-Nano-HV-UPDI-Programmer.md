@@ -69,6 +69,14 @@ You can now use the Nano HV programmer to "Burn Bootloader" or to "Upload Using 
 | pins 2-3 shorted | HV        | UPDI, RESET        | YES      | NO          |
 | pins 1-2 shorted | PCHV      | UPDI, RESET, GPIO  | YES      | YES         |
 
+**Recommended Connections:**
+
+| Jumper J2        | Prog Mode | PA0 Configurations | 3-pin Header    | 6-pin Header            |
+| ---------------- | --------- | ------------------ | --------------- | ----------------------- |
+| no jumper        | UPDI      | UPDI               | GND, UPDI       | 5V                      |
+| pins 2-3 shorted | HV        | UPDI, RESET        | GND, UPDI       | 5V                      |
+| pins 1-2 shorted | PCHV      | UPDI, RESET, GPIO  | T5V*, GND, UPDI | 5V* (see results below) |
+
 **Status Led Operation:**
 
 Red and yellow LEDs are ON when in programming mode.  On startup, the yellow LED will indicate overload status. It also indicates a failed programming session if it remains on. When the programming mode is set to HV or PCHV, a bright blue LED will flash to show the HV pulse during programming of the target.
