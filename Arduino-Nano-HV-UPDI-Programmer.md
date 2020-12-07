@@ -111,7 +111,39 @@ This is a 3-stage charge pump with MCU controlled voltage supply (HVPWR), shut d
 
 The HV pulse duration is about 700µs and has approximately 250µs exponential ramp-up to 12V. The 12V zener diode has a tight VZ tolerance, low capacitance and low leakage current.  An N-channel MOSFET is used to quickly discharge the capacitors within 5µs, which is well within the 10µs allowed to release the HV pulse. The fast discharge drives a high energy negative pulse at each of the clock signals, so this is clamped to GND by several Schottky diodes to protect the MCU. A Schottky diode is added after the regulator to isolate the charge pump from the UDPI signal during normal UPDI transmission. The programmer's UPDI signal is protected from the 12V pulse by a series 1.2K resistor and a Schottky diode tied to 5V.
 
+#### Operational Test Results
 
+- Arduino 1.8.13
+- megaTinyCore 2.1.5 via Boards Manager
+- Chip Settings: Clock 20MHz, default timer, Support serial event: No,  BOD 1.8V, BOD Mode: Disabled, EEPROM Retained, SUT 8ms
+- ATtiny412F on SOIC-8 to DIP-8 adapter
+- Programmer UPDI connected directly to target UPDI pin (PA0)
+
+| Programmer Mode | UPDI Pin Mode | Optiboot Option | Target Power | Upload Using Programmer | Burn Bootloader |
+| --------------- | ------------- | --------------- | ------------ | ----------------------- | --------------- |
+| UPDI            | UPDI          | No              | T5V          | Success                 | Success         |
+|                 |               |                 | 5V           | Success                 | Success         |
+|                 |               | Yes             | T5V          | Success                 | Success         |
+|                 |               |                 | 5V           | Success                 | Success         |
+|                 |               |                 |              |                         |                 |
+| HV              | Reset         | No              | T5V          | Success 1               | Success 1       |
+|                 |               |                 | 5V           | Success 1               | Success 1       |
+|                 |               | Yes             | T5V          | Success                 | Success         |
+|                 |               |                 | 5V           | Success                 | Success         |
+|                 |               |                 |              |                         |                 |
+| PCHV            | GPIO          | No              | T5V          | Fail                    | Fail            |
+|                 |               |                 | 5V           | Success 1               | Success 1       |
+|                 |               | Yes             | T5V          | Success                 | Success         |
+|                 |               |                 | 5V           | Success                 | Success         |
+
+**Success 1:**  Success or Fail toggles, may require 2 programming attempts
+
+**Fail:** `...bad response to leave progmode command: RSP_NO_TARGET_POWER`
+**Workaround:** Use 5V power pin or switch jumper to HV mode (may require 2 programming attempts)
+
+
+
+#### Shared Design
 
 [![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/37cce55cafa3615174815db1968ae783.png)](https://oshpark.com/shared_projects/cxgBKsCQ)
 
