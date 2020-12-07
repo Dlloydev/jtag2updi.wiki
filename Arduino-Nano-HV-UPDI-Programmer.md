@@ -111,7 +111,7 @@ This is a 3-stage charge pump with MCU controlled voltage supply (HVPWR), shut d
 
 The HV pulse duration is about 700µs and has approximately 250µs exponential ramp-up to 12V. The 12V zener diode has a tight VZ tolerance, low capacitance and low leakage current.  An N-channel MOSFET is used to quickly discharge the capacitors within 5µs, which is well within the 10µs allowed to release the HV pulse. The fast discharge drives a high energy negative pulse at each of the clock signals, so this is clamped to GND by several Schottky diodes to protect the MCU. A Schottky diode is added after the regulator to isolate the charge pump from the UDPI signal during normal UPDI transmission. The programmer's UPDI signal is protected from the 12V pulse by a series 1.2K resistor and a Schottky diode tied to 5V.
 
-#### Operational Test Results
+### Operational Test Results
 
 - Arduino 1.8.13
 - megaTinyCore 2.1.5 via Boards Manager
