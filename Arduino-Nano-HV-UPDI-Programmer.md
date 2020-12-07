@@ -143,7 +143,7 @@ The HV pulse duration is about 700µs and has approximately 250µs exponential r
 
 
 
-#### Shared Design
+### Shared Design
 
 [![Click for shared Design](https://644db4de3505c40a0444-327723bce298e3ff5813fb42baeefbaa.ssl.cf1.rackcdn.com/37cce55cafa3615174815db1968ae783.png)](https://oshpark.com/shared_projects/cxgBKsCQ)
 
