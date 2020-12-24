@@ -1,1 +1,0 @@
-<a href="https://www.tindie.com/stores/dlloyd/?ref=offsite_badges&utm_source=sellers_dlloyd&utm_medium=badges&utm_campaign=badge_small"><img src="https://d2ss6ovg47m0r5.cloudfront.net/badges/tindie-smalls.png" alt="I sell on Tindie" width="150" height="35"></a>
