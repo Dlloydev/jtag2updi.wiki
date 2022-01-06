@@ -1,7 +1,11 @@
-## Inflection Point Step Tests
+## HV UPDI Programmers for tinyAVR® 0-1 series MCUs and Arduino
 
-### Hardware
+### What are HV UPDI Programmers?
 
-|                            Board                             |                            Sensor                            |                            Heater                            |
-| :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
-| ![image](https://user-images.githubusercontent.com/63488701/148284811-44dfea0b-3946-45e7-aab8-04d73a99737c.png)[TCLab (Arduino Leonardo)](http://apmonitor.com/pdc/index.php/Main/ArduinoTemperatureControl) | ![image](https://user-images.githubusercontent.com/63488701/148284389-f9b7d6ba-b14f-490f-a008-04fb329dee6e.png)[TMP36GZ Thermistor](https://apmonitor.com/pdc/index.php/Main/TCLabSensor) | ![image](https://user-images.githubusercontent.com/63488701/148286496-f03fb73f-30fa-4242-a93d-ad23830bf672.png)[TIP31C](https://apmonitor.com/pdc/index.php/Main/TCLabActuator) |
+The tinyAVR® [0 series](https://www.microchip.com/design-centers/8-bit/avr-mcus/device-selection/attiny1607) and [1-series](https://www.microchip.com/design-centers/8-bit/avr-mcus/device-selection/attiny3217) are programmed through the Unified Program and Debug Interface (UPDI) that uses the UPDI/reset pin. This pin is both multi-functional and high voltage tolerant. If configured as Reset or GPIO, a 12V enable sequence is needed to place it in UPDI mode to allow programming.
+
+The HV UPDI programmers here are open source hardware and work with the [megaTinyCore](https://github.com/SpenceKonde/megaTinyCore)  , [DxCore](https://github.com/SpenceKonde/DxCore) or [megaCoreX](https://github.com/MCUdude/MegaCoreX) and the [Arduino IDE](https://www.arduino.cc/en/Main/Software). They're low cost, easy to use and don't interfere with the normal workflow in Arduino.
+
+### What makes this special?
+
+A HV programmer will open up possibilities for utilizing the UPDI/Reset/GPIO pin (PA0) in your design for various purposes, while alleviating the fear of getting locked out from the MCU.
