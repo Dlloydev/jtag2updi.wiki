@@ -224,6 +224,28 @@ myservo.write(pin, value, speed, ke)
 
 <details>
 
+<summary><h3>writeMicroseconds()</h3></summary>
+
+##### Description
+
+This function calls the write() function above.
+
+**Syntax**
+
+```c++
+myservo.writeMicroseconds()
+```
+
+##### Parameters
+
+- none.
+
+##### Returns
+
+- nothing
+
+<details>
+
 <summary><h3>read()</h3></summary>
 
 ##### Description
