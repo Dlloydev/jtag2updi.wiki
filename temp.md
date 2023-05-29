@@ -170,37 +170,6 @@ Servo myservo = Servo();
 
 <details>
 
-<summary><h3>writePwm()</h3></summary>
-
-##### Description
-
-This function writes the duty and optionally the frequency, resolution and phase parameters. If necessary, the pin will be automatically attached to the first available pwm channel. To avoid conflicts with other code, the pin will not be attached if previously accessed.
-
-##### Syntax
-
-```c++
-myservo.writePwm(pin, duty)
-myservo.writePwm(pin, duty, frequency)
-myservo.writePwm(pin, duty, frequency, resolution)
-myservo.writePwm(pin, duty, frequency, resolution, phase)
-```
-
-##### Parameters
-
-- **pin**  The pin number which (if necessary) will be attached to the next free channel *(uint8_t)*
-- **duty**  This sets the pwm duty. The range is 0 to (2**resolution) - 1 *(uint32_t)*
-- **frequency**  The pwm timer frequency (Hz). The frequency and resolution limits are interdependent *(uint32_t)*. For more details, see [Supported Range of Frequency and Duty Resolutions](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/ledc.html#ledc-api-supported-range-frequency-duty-resolution).
-- **resolution**  The bit resolution of the pwm duty *(uint8_t)*
-- **phase**  This is also referred to as the **hpoint** value, which is the timer/counter value that the pwm output turns on. The useable range is the same as for the duty parameter. This can be used to phase shift the output or for synchronization. When the phase parameter is used, the pwm output will initiate in a paused state to allow synchronization *(uint32_t)*
-
-##### Returns
-
-The set frequency *(float)*
-
-</details>
-
-<details>
-
 <summary><h3>write()</h3></summary>
 
 ##### Description:
@@ -353,8 +322,6 @@ myservo.attach(pin, ch, minUs, maxUs, speed, ke, invert)  // as above with inver
 
 </details>
 
-
-
 <details>
 
 <summary><h3>attached()</h3></summary>
@@ -385,8 +352,6 @@ myservo.attached(pin)
 <details>
 
 <summary><h3>attachedPin()</h3></summary>
-
-### attachedPin()
 
 ##### Description
 
@@ -435,6 +400,38 @@ myservo.attachInvert(pin, ch);  // attach to specified ch with inverted pwm
 - free channels exist, 253 *(uint8_t)*
 - If attached, the channel number (0-15) *(uint8_t)*
 - If not attached, 255 *(uint8_t)*
+
+</details>
+
+
+<details>
+
+<summary><h3>writePwm()</h3></summary>
+
+##### Description
+
+This function writes the duty and optionally the frequency, resolution and phase parameters. If necessary, the pin will be automatically attached to the first available pwm channel. To avoid conflicts with other code, the pin will not be attached if previously accessed.
+
+##### Syntax
+
+```c++
+myservo.writePwm(pin, duty)
+myservo.writePwm(pin, duty, frequency)
+myservo.writePwm(pin, duty, frequency, resolution)
+myservo.writePwm(pin, duty, frequency, resolution, phase)
+```
+
+##### Parameters
+
+- **pin**  The pin number which (if necessary) will be attached to the next free channel *(uint8_t)*
+- **duty**  This sets the pwm duty. The range is 0 to (2**resolution) - 1 *(uint32_t)*
+- **frequency**  The pwm timer frequency (Hz). The frequency and resolution limits are interdependent *(uint32_t)*. For more details, see [Supported Range of Frequency and Duty Resolutions](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/ledc.html#ledc-api-supported-range-frequency-duty-resolution).
+- **resolution**  The bit resolution of the pwm duty *(uint8_t)*
+- **phase**  This is also referred to as the **hpoint** value, which is the timer/counter value that the pwm output turns on. The useable range is the same as for the duty parameter. This can be used to phase shift the output or for synchronization. When the phase parameter is used, the pwm output will initiate in a paused state to allow synchronization *(uint32_t)*
+
+##### Returns
+
+The set frequency *(float)*
 
 </details>
 
