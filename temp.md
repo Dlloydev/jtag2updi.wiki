@@ -41,8 +41,6 @@
 
 </details>
 
-
-
 ![image](https://github.com/Dlloydev/jtag2updi/assets/63488701/8217e847-b427-4b2b-9f39-f941578af63d)
 
 ### Description
@@ -50,6 +48,8 @@
 This library uses the ESP32 Arduino framework's [ledc](https://github.com/espressif/arduino-esp32/blob/master/cores/esp32/esp32-hal-ledc.c) functions and provides up to 16 channels for servos, pwm, leds, buzzers etc. Includes smart GPIO pin management where any pin will not be automatically attached if previously accessed by other code. Includes advanced control methods like timer pause/resume, phase delay using hpoint, inverted pwm and tunable servo easing.
 
 Servo Easing is fully integrated into the servo write and attach functions. Only 2 parameters give complete control over the speed and the easing characteristic of the servo. The method used for easing is a [Normalized Tunable Sigmoid](https://www.desmos.com/calculator/ejkcwglzd1) ([reference](https://dhemery.github.io/DHE-Modules/technical/sigmoid/)).
+
+
 
 ### Arduino core for the ESP32, ESP32-S2, ESP32-S3 and ESP32-C3
 
@@ -127,10 +127,6 @@ After a new servo position is programmed, repeatedly call the servoWrite functio
 
 </details>
 
-
-
-</details>
-
 <details>
 
 <summary><h3>PWM Channel Configuration</h3></summary>
@@ -164,9 +160,13 @@ Frequency and resolution values are shared by each channel pair thats on the sam
 
 </details>
 
+### Reference (Servo.h)
 
 
-### write()
+
+<details>
+
+<summary><h4>writePwm()</h4></summary>
 
 ##### Description
 
@@ -175,10 +175,10 @@ This function writes the duty and optionally the frequency, resolution and phase
 ##### Syntax
 
 ```c++
-pwm.write(pin, duty)
-pwm.write(pin, duty, frequency)
-pwm.write(pin, duty, frequency, resolution)
-pwm.write(pin, duty, frequency, resolution, phase)
+myservo.writePwm(pin, duty)
+myservo.writePwm(pin, duty, frequency)
+myservo.writePwm(pin, duty, frequency, resolution)
+myservo.writePwm(pin, duty, frequency, resolution, phase)
 ```
 
 ##### Parameters
@@ -193,7 +193,39 @@ pwm.write(pin, duty, frequency, resolution, phase)
 
 The set frequency *(float)*
 
+</details>
 
+<details>
+
+<summary><h4>writePwm()</h4></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><h4>writePwm()</h4></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><h4>writePwm()</h4></summary>
+
+
+
+</details>
+
+<details>
+
+<summary><h4>writePwm()</h4></summary>
+
+
+
+</details>
 
 ### writeServo()
 
