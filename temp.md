@@ -17,7 +17,7 @@
 | -------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Header   | Servo.h                                                      | Servo.h                                                      | pwmWrite.h                                                   |
 | Includes | ServoTimers.h                                                | pwmWrite.h                                                   | driver/ledc.h                                                |
-| Methods  | attach() **^2^**                                             | attach() **^10^**                                            | attachServo() **^10^**                                       |
+| Methods  | attach() <sup><b> 2</b></sup>                                | attach() **^10^**                                            | attachServo() **^10^**                                       |
 |          | write()                                                      | write() **^2^**                                              | writeServo() **^2^**                                         |
 |          | writeMicroseconds()                                          | writeMicroseconds()                                          | n/a                                                          |
 |          | read()                                                       | read()                                                       | read()                                                       |
