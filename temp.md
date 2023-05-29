@@ -161,7 +161,12 @@ Frequency and resolution values are shared by each channel pair thats on the sam
 
 ## Reference (Servo.h)
 
+### Include and Instantiate
 
+```c++
+#include <Servo.h>
+Servo myservo = Servo();
+```
 
 <details>
 
