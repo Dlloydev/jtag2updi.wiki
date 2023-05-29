@@ -3,8 +3,7 @@
 [![arduino-library-badge](https://www.ardu-badge.com/badge/ESP32%20ESP32S2%20AnalogWrite.svg?)](https://www.ardu-badge.com/ESP32%20ESP32S2%20AnalogWrite)  <a href="https://registry.platformio.org/libraries/dlloydev/ESP32 ESP32S2 AnalogWrite"><img src="https://badges.registry.platformio.org/packages/dlloydev/library/ESP32 ESP32S2 AnalogWrite.svg" alt="PlatformIO Registry" /></a>
 
 <details>
-
-<summary><h3>Comparison to Servo Library for Arduino</h3></summary>
+<summary><h2>Comparison to Servo Library for Arduino</h2></summary>
 
 - Both libraries use the same header filename: `Servo.h`
 - Methods in both libraries have identical names.
@@ -57,7 +56,7 @@ Recommend using the [latest release](https://github.com/espressif/arduino-esp32)
 
 <details>
 
-<summary><h3>Servo Easing</h3></summary>
+<summary><h2>Servo Easing</h2></summary>
 
 Just 2 easing parameters (speed and easing constant) for unlimited control ...
 
@@ -89,7 +88,7 @@ After a new servo position is programmed, repeatedly call the servoWrite functio
 
 <details>
 
-<summary><h3>Examples</h3></summary>
+<summary><h2>Examples</h2></summary>
 
 [![Wokwi_badge](https://user-images.githubusercontent.com/63488701/212449119-a8510897-c860-4545-8c1a-794169547ba1.svg)](https://wokwi.com/projects/351231798778266200)  [Note Explorer ♩ ♪ ♫ ♬](https://github.com/Dlloydev/ESP32-ESP32S2-AnalogWrite/blob/main/examples/Note_Explorer/Note_Explorer.ino)   Plays all 96 ledc notes that are available, non blocking
 
@@ -129,7 +128,7 @@ After a new servo position is programmed, repeatedly call the servoWrite functio
 
 <details>
 
-<summary><h3>PWM Channel Configuration</h3></summary>
+<summary><h2>PWM Channel Configuration</h2></summary>
 
 | Board       | PWM Pins                  | PWM, Duty and Phase Channels | Frequency and Resolution Channels |
 | ----------- | ------------------------- | ---------------------------- | --------------------------------- |
@@ -160,13 +159,13 @@ Frequency and resolution values are shared by each channel pair thats on the sam
 
 </details>
 
-### Reference (Servo.h)
+## Reference (Servo.h)
 
 
 
 <details>
 
-<summary><h4>writePwm()</h4></summary>
+<summary><h3>writePwm()</h3></summary>
 
 ##### Description
 
@@ -197,7 +196,7 @@ The set frequency *(float)*
 
 <details>
 
-<summary><h4>writePwm()</h4></summary>
+<summary><h3>writePwm()</h3></summary>
 
 
 
@@ -205,7 +204,7 @@ The set frequency *(float)*
 
 <details>
 
-<summary><h4>writePwm()</h4></summary>
+<summary><h3>writePwm()</h3></summary>
 
 
 
@@ -213,7 +212,7 @@ The set frequency *(float)*
 
 <details>
 
-<summary><h4>writePwm()</h4></summary>
+<summary><h3>writePwm()</h3></summary>
 
 
 
@@ -221,7 +220,7 @@ The set frequency *(float)*
 
 <details>
 
-<summary><h4>writePwm()</h4></summary>
+<summary><h3>writePwm()</h3></summary>
 
 
 
