@@ -159,7 +159,7 @@ Frequency and resolution values are shared by each channel pair thats on the sam
 
 </details>
 
-### Reference (Servo.h)
+## Reference (Servo.h)
 
 
 
@@ -196,37 +196,7 @@ The set frequency *(float)*
 
 <details>
 
-<summary><h3>writePwm()</h3></summary>
-
-
-
-</details>
-
-<details>
-
-<summary><h3>writePwm()</h3></summary>
-
-
-
-</details>
-
-<details>
-
-<summary><h3>writePwm()</h3></summary>
-
-
-
-</details>
-
-<details>
-
-<summary><h3>writePwm()</h3></summary>
-
-
-
-</details>
-
-### writeServo()
+<summary><h3>write()</h3></summary>
 
 ##### Description:
 
@@ -260,8 +230,8 @@ This process is automatic - the servo pin will be attached to the next free chan
 ##### Syntax
 
 ```c++
-pwm.writeServo(pin, value)
-pwm.writeServo(pin, value, speed, ke)
+myservo.write(pin, value)
+myservo.write(pin, value, speed, ke)
 ```
 
 ##### Parameters
@@ -276,9 +246,320 @@ pwm.writeServo(pin, value, speed, ke)
 - If the servo easing constant `ke` is 1.0 (default) then the pwm duty value *(uint32_t)* is returned.
 - If  `ke` is less than 1.0, then a normalized float value (0.0 to 1.0) is returned. This represents the programmed servo position from start to stop as it moves over time. When the returned value reaches 0.5, this represents both 50% travel and 50% time duration, no matter what easing constant is set.
 
+</details>
+
+<details>
+
+<summary><h3>read()</h3></summary>
+
+##### Description
+
+Read the current angle of the servo in degrees. The returned value is *float* type which provides improved resolution and takes advantage of the high resolution offered by the timer.
+
+**Syntax**
+
+```c++
+myservo.read(pin)
+```
+
+##### Parameters
+
+- **pin**  The pin number *(uint8_t)
+
+##### Returns
+
+- The angle of the servo, from 0 to 180 degrees *(float)*
+
+</details>
+
+<details>
+
+<summary><h3>readMicroseconds()</h3></summary>
+
+##### Description
+
+Reads the timer channel's duty value in microseconds. The minimum limit is 544 μs representing 0 degrees shaft rotation and the  maximum limit is 2400 μs representing 180 degrees shaft rotation. The returned value is *float* type which provides improved resolution and takes advantage of the high resolution offered by the timer.
+
+**Syntax**
+
+```c++
+myservo.readMicroseconds(pin)
+```
+
+##### Parameters
+
+- **pin**  The pin number *(uint8_t)
+
+##### Returns
+
+- The channel's duty value converted to microseconds *(float)*
+
+</details>
+
+<details>
+
+<summary><h3>attach()</h3></summary>
+
+##### Description
+
+This function allows auto-attaching a pin to the first available channel if only the pin is specified. To have the pin assigned to a specific channel, use both the pin and channel (ch) parameters. Additionally, there are parameters available for setting the servo timer values for minimum and maximum microseconds. 
+
+**Syntax**
+
+```c++
+myservo.attach(pin)                                       // auto attach to 1st free channel
+myservo.attach(pin, invert)                               // as above with invert
+myservo.attach(pin, ch)                                   // attach to specified channel
+myservo.attach(pin, ch, invert)                           // as above with invert
+myservo.attach(pin, minUs, maxUs)                         // auto attach to free ch, servo limits
+myservo.attach(pin, ch, minUs, maxUs)                     // attach to specified ch, servo limits
+myservo.attach(pin, ch, minUs, maxUs, invert)             // as above with invert
+myservo.attach(pin, minUs, maxUs, speed, ke)              // attach to free ch, speed, easing const
+myservo.attach(pin, ch, minUs, maxUs, speed, ke)          // as above but attaches to specified ch
+myservo.attach(pin, ch, minUs, maxUs, speed, ke, invert)  // as above with invert
+```
+
+##### Parameters
+
+- **pin**  The pin number *(uint8_t)*
+
+- **ch**  This optional parameter is used to attach the pin to a specific channel *(uint8_t)*)
+
+- **minUs**  Minimum timer width in microseconds *(uint16_t)
+
+- **maxUs**  Maximum timer width in microseconds *(uint16_t)*
+
+- **speed**  This servo easing parameter has units degrees/second (float). For example, if `speed` is set to 100 deg/s and the servo position value is changed from 0 to 180 deg, then the servo will take 1.8 sec (1800 ms) to complete its travel. Its motion (response) will be determined by `ke`,
+
+- **ke**  Servo easing constant for a [Normalized Tunable Sigmoid](https://www.desmos.com/calculator/ejkcwglzd1). A `ke` value of 0.0 represents a linear response. As you increase `ke`, this increases the steepness of a sigmoid response. When `ke` is 1.0, normal "instantaneous" servo response is enabled and the speed parameter is ignored.
+
+- **invert**  Inverts the PWM output. Allows using a simpler driver for higher voltage servo control. Only one NPN transistor or N-Channel MOSFET needed. No additional latency added as found with software inversion because the inverted pulse remains at the start of the refresh period rather than being flipped to the end of the refresh period  *(bool)*.
+
+  [Servo_Sweep_Inverted](https://wokwi.com/projects/351967394028061269)
+
+  ![image](https://user-images.githubusercontent.com/63488701/236273265-0cdf2dca-78b8-4afd-8924-1f263c7cde80.png)
+
+##### Returns
+
+- If not a valid pin, 254 *(uint8_t)*
+- free channels exist, 253 *(uint8_t)*
+- If attached, the channel number (0-15) *(uint8_t)*
+- If not attached, 255 *(uint8_t)*
+
+</details>
 
 
-### tone()
+
+<details>
+
+<summary><h3>attached()</h3></summary>
+
+##### Description
+
+This function checks the pin status and if attached, returns the channel number. 
+
+**Syntax**
+
+```c++
+myservo.attached(pin)
+```
+
+##### Parameters
+
+- **pin**  The pin number *(uint8_t)
+
+##### Returns
+
+- If not a valid pin, 254 *(uint8_t)*
+- free channels exist, 253 *(uint8_t)*
+- If attached, the channel number (0-15) *(uint8_t)*
+- If not attached, 255 *(uint8_t)*
+
+</details>
+
+<details>
+
+<summary><h3>attachedPin()</h3></summary>
+
+### attachedPin()
+
+##### Description
+
+This function returns the pin that's attached to the specified channel.
+
+**Syntax**
+
+```c++
+myservo.attachedPin(ch)
+```
+
+##### Parameters
+
+- **pin**  The pin number *(uint8_t)
+
+##### Returns
+
+- If attached, the pin number *(uint8_t)*
+- If the channel is free, 255 *(uint8_t)*
+
+</details>
+
+<details>
+
+<summary><h3>attachInvert()</h3></summary>
+
+##### Description
+
+This function allows auto-attaching a pin to the first available channel if only the pin is specified. To have the pin assigned to a specific channel, use both the pin and channel (ch) parameters. The pwm output will be inverted. The duty value represents the low period.
+
+**Syntax**
+
+```c++
+myservo.attachInvert(pin);      // attach pin to next free channel with inverted pwm
+myservo.attachInvert(pin, ch);  // attach to specified ch with inverted pwm
+```
+
+##### Parameters
+
+- **pin**  The pin number *(uint8_t)*
+- **ch**  This optional parameter is used to attach the pin to a specific channel *(uint8_t)*)
+
+##### Returns
+
+- If not a valid pin, 254 *(uint8_t)*
+- free channels exist, 253 *(uint8_t)*
+- If attached, the channel number (0-15) *(uint8_t)*
+- If not attached, 255 *(uint8_t)*
+
+</details>
+
+<details>
+
+<summary><h3>detachPin()</h3></summary>
+
+##### Description
+
+This function removes control of the pin from the specified PWM channel.  Also, the channel defaults are applied.
+
+**Syntax**
+
+```c++
+myservo.detachPin(pin)
+```
+
+##### Parameters
+
+- **pin**  The pin number *(uint8_t)*
+
+##### Returns
+
+- nothing
+
+</details>
+
+<details>
+
+<summary><h3>pause()</h3></summary>
+
+##### Description
+
+This function is used internally by the write() function when the phase parameter is used to allow synchronization of multiple pwm signals. 
+
+If this function is manually called, any channel(s) that get configured will have their PWM output paused.  Then calling `resume()` will start all newly configured channels at the same time. Note that this approach limits the maximum pwm frequency to about 10kHz or some pulses or glitches might occur during channel configuration.
+
+**Syntax**
+
+```c++
+myservo.pause()
+```
+
+##### Parameters
+
+- none.
+
+##### Returns
+
+- nothing
+
+</details>
+
+<details>
+
+<summary><h3>resume()</h3></summary>
+
+##### Description
+
+This function is used to start the pwm outputs of all channels to synchronize (align) the signals. Note that there will be a consistent delay between the startup of each timer which can be corrected by using the `write()` function's phase parameter.
+
+**Syntax**
+
+```c++
+myservo.resume()
+```
+
+##### Parameters
+
+- none.
+
+##### Returns
+
+- nothing
+
+</details>
+
+<details>
+
+<summary><h3>setFrequency()</h3></summary>
+
+##### Description
+
+Sets the PWM frequency on any PWM pin.
+
+**Syntax**
+
+```c++
+myservo.setFrequency(pin, frequency)
+```
+
+##### Parameters
+
+- **pin**  The pin number  (uint8_t) If the pin is detached (free) and there's a free channel available, the pin will be attached to the first free channel that's found *(uint8_t)*
+- **frequency**  The frequency in Hz. The default is 1000 Hz *(uint32_t)*
+
+##### Returns
+
+- The frequency set by the timer hardware *(float)*
+
+</details>
+
+<details>
+
+<summary><h3>setResolution()</h3></summary>
+
+##### Description
+
+Sets the PWM resolution for any PWM pin.
+
+**Syntax**
+
+```c++
+myservo.setResolution(pin, resolution)
+```
+
+##### Parameters
+
+- **pin**  The pin number  (uint8_t) If the pin is detached (free) and there's a free channel available, the pin will be attached to the first free channel that's found *(uint8_t)*
+- **resolution**  The PWM resolution can be set from 1-bit to 16-bit, default is 8-bit *(uint8_t)*
+
+##### Returns
+
+- The set resolution reported by the pin channel *(uint8_t)*
+
+</details>
+
+<details>
+
+<summary><h3>tone()</h3></summary>
 
 ##### Description:
 
@@ -295,8 +576,8 @@ This process is automatic - the tone pin will be attached to the next free chann
 ##### Syntax
 
 ```c++
-pwm.tone(pin, frequency, duration)
-pwm.tone(pin, frequency, duration, interval)
+myservo.tone(pin, frequency, duration)
+myservo.tone(pin, frequency, duration, interval)
 ```
 
 ##### Parameters
@@ -310,9 +591,11 @@ pwm.tone(pin, frequency, duration, interval)
 
 - nothing
 
+</details>
 
+<details>
 
-### note()
+<summary><h3>note()</h3></summary>
 
 ##### Description:
 
@@ -344,289 +627,11 @@ pwm.note(pin, note, octave, duration, interval)
 
 - nothing
 
+</details>
 
+<details>
 
-### read()
-
-##### Description
-
-Read the current angle of the servo in degrees. The returned value is *float* type which provides improved resolution and takes advantage of the high resolution offered by the timer.
-
-**Syntax**
-
-```c++
-read(pin)
-```
-
-##### Parameters
-
-- **pin**  The pin number *(uint8_t)
-
-##### Returns
-
-- The angle of the servo, from 0 to 180 degrees *(float)*
-
-
-
-### readMicroseconds()
-
-##### Description
-
-Reads the timer channel's duty value in microseconds. The minimum limit is 544 μs representing 0 degrees shaft rotation and the  maximum limit is 2400 μs representing 180 degrees shaft rotation. The returned value is *float* type which provides improved resolution and takes advantage of the high resolution offered by the timer.
-
-**Syntax**
-
-```c++
-readMicroseconds(pin)
-```
-
-##### Parameters
-
-- **pin**  The pin number *(uint8_t)
-
-##### Returns
-
-- The channel's duty value converted to microseconds *(float)*
-
-
-
-### attach()
-
-##### Description
-
-This function allows auto-attaching a pin to the first available channel if only the pin is specified. To have the pin assigned to a specific channel, use both the pin and channel (ch) parameters. Additionally, there are parameters available for setting the servo timer values for minimum and maximum microseconds. 
-
-**Syntax**
-
-```c++
-attach(pin)                                       // auto attach to 1st free channel
-attach(pin, ch)                                   // attach to specified channel 
-attach(pin, minUs, maxUs)                         // auto attach to free ch with servo limits
-attach(pin, ch, minUs, maxUs)                     // attach to specified ch with servo limits
-attach(pin, minUs, maxUs, speed, ke)              // attach to free ch with speed and easing constant
-attach(pin, ch, minUs, maxUs, speed, ke)          // as above but attaches to specified channel
-attach(pin, ch, minUs, maxUs, speed, ke, invert)  // as above with invert  
-```
-
-##### Parameters
-
-- **pin**  The pin number *(uint8_t)*
-
-- **ch**  This optional parameter is used to attach the pin to a specific channel *(uint8_t)*)
-
-- **minUs**  Minimum timer width in microseconds *(uint16_t)
-
-- **maxUs**  Maximum timer width in microseconds *(uint16_t)*
-
-- **speed**  This servo easing parameter has units degrees/second (float). For example, if `speed` is set to 100 deg/s and the servo position value is changed from 0 to 180 deg, then the servo will take 1.8 sec (1800 ms) to complete its travel. Its motion (response) will be determined by `ke`,
-
-- **ke**  Servo easing constant for a [Normalized Tunable Sigmoid](https://www.desmos.com/calculator/ejkcwglzd1). A `ke` value of 0.0 represents a linear response. As you increase `ke`, this increases the steepness of a sigmoid response. When `ke` is 1.0, normal "instantaneous" servo response is enabled and the speed parameter is ignored.
-
-- **invert**  Inverts the PWM output. Allows using a simpler driver for higher voltage servo control. Only one NPN transistor or N-Channel MOSFET needed. No additional latency added as found with software inversion because the inverted pulse remains at the start of the refresh period rather than being flipped to the end of the refresh period  *(bool)*.
-
-  [Servo_Sweep_Inverted](https://wokwi.com/projects/351967394028061269)
-
-  ![image](https://user-images.githubusercontent.com/63488701/236273265-0cdf2dca-78b8-4afd-8924-1f263c7cde80.png)
-
-##### Returns
-
-- If not a valid pin, 254 *(uint8_t)*
-- free channels exist, 253 *(uint8_t)*
-- If attached, the channel number (0-15) *(uint8_t)*
-- If not attached, 255 *(uint8_t)*
-
-
-
-### attachInvert()
-
-##### Description
-
-This function allows auto-attaching a pin to the first available channel if only the pin is specified. To have the pin assigned to a specific channel, use both the pin and channel (ch) parameters. The pwm output will be inverted. The duty value represents the low period.
-
-**Syntax**
-
-```c++
-attachInvert(pin);      // attach pin to next free channel with inverted pwm
-attachInvert(pin, ch);  // attach to specified ch with inverted pwm
-```
-
-##### Parameters
-
-- **pin**  The pin number *(uint8_t)*
-- **ch**  This optional parameter is used to attach the pin to a specific channel *(uint8_t)*)
-
-##### Returns
-
-- If not a valid pin, 254 *(uint8_t)*
-- free channels exist, 253 *(uint8_t)*
-- If attached, the channel number (0-15) *(uint8_t)*
-- If not attached, 255 *(uint8_t)*
-
-
-
-### attached()
-
-##### Description
-
-This function checks the pin status and if attached, returns the channel number. 
-
-**Syntax**
-
-```c++
-attached(pin)
-```
-
-##### Parameters
-
-- **pin**  The pin number *(uint8_t)
-
-##### Returns
-
-- If not a valid pin, 254 *(uint8_t)*
-- free channels exist, 253 *(uint8_t)*
-- If attached, the channel number (0-15) *(uint8_t)*
-- If not attached, 255 *(uint8_t)*
-
-
-
-### attachedPin()
-
-##### Description
-
-This function returns the pin that's attached to the specified channel.
-
-**Syntax**
-
-```c++
-attachedPin(ch)
-```
-
-##### Parameters
-
-- **pin**  The pin number *(uint8_t)
-
-##### Returns
-
-- If attached, the pin number *(uint8_t)*
-- If the channel is free, 255 *(uint8_t)*
-
-
-
-### detachPin()
-
-##### Description
-
-This function removes control of the pin from the specified PWM channel.  Also, the channel defaults are applied.
-
-**Syntax**
-
-```c++
-pwm.detachPin(pin)
-```
-
-##### Parameters
-
-- **pin**  The pin number *(uint8_t)*
-
-##### Returns
-
-- nothing
-
-
-
-### pause()
-
-##### Description
-
-This function is used internally by the write() function when the phase parameter is used to allow synchronization of multiple pwm signals. 
-
-If this function is manually called, any channel(s) that get configured will have their PWM output paused.  Then calling `resume()` will start all newly configured channels at the same time. Note that this approach limits the maximum pwm frequency to about 10kHz or some pulses or glitches might occur during channel configuration.
-
-**Syntax**
-
-```c++
-pwm.pause()
-```
-
-##### Parameters
-
-- none.
-
-##### Returns
-
-- nothing
-
-
-
-### resume()
-
-##### Description
-
-This function is used to start the pwm outputs of all channels to synchronize (align) the signals. Note that there will be a consistent delay between the startup of each timer which can be corrected by using the `write()` function's phase parameter.
-
-**Syntax**
-
-```c++
-pwm.resume()
-```
-
-##### Parameters
-
-- none.
-
-##### Returns
-
-- nothing
-
-
-
-### setFrequency()
-
-##### Description
-
-Sets the PWM frequency on any PWM pin.
-
-**Syntax**
-
-```c++
-pwm.setFrequency(pin, frequency)
-```
-
-##### Parameters
-
-- **pin**  The pin number  (uint8_t) If the pin is detached (free) and there's a free channel available, the pin will be attached to the first free channel that's found *(uint8_t)*
-- **frequency**  The frequency in Hz. The default is 1000 Hz *(uint32_t)*
-
-##### Returns
-
-- The frequency set by the timer hardware *(float)*
-
-
-
-### setResolution()
-
-##### Description
-
-Sets the PWM resolution for any PWM pin.
-
-**Syntax**
-
-```c++
-pwm.setResolution(pin, resolution)
-```
-
-##### Parameters
-
-- **pin**  The pin number  (uint8_t) If the pin is detached (free) and there's a free channel available, the pin will be attached to the first free channel that's found *(uint8_t)*
-- **resolution**  The PWM resolution can be set from 1-bit to 16-bit, default is 8-bit *(uint8_t)*
-
-##### Returns
-
-- The set resolution reported by the pin channel *(uint8_t)*
-
-
-
-### printDebug()
+<summary><h3>printDebug()</h3></summary>
 
 ##### Description
 
@@ -635,7 +640,7 @@ This function prints the available PWM pins to choose from and a formatted outpu
 **Syntax**
 
 ```c++
-pwm.printDebug()
+myservo.printDebug()
 ```
 
 ##### Parameters (optional)
@@ -647,6 +652,8 @@ pwm.printDebug()
 - serial report on serial monitor
 
 ![image](https://user-images.githubusercontent.com/63488701/229374511-de75b97d-f91f-44d0-b103-0ca858d16727.png)
+
+</details>
 
 ```
 This Library is licensed under the MIT License
