@@ -2,17 +2,16 @@
 
 <details>
 
-<summary><h3>Tips for collapsed sections</h3></summary>
+<summary><h3>Servo Library Comparison</h3></summary>
 
-### You can add a header
+- Both libraries use the same header filename: `Servo.h`
+- All common methods in both libraries have identical names.
+- With the Servo Library for Arduino, each servo is instantiated, whereas only one instance is used with the ESP32 ESP32S2 AnalogWrite library to control up to 16 servos. Therefore, the `write()` method in the ESP32 ESP32S2 AnalogWrite library has a pin parameter to select the attached servo.
 
-You can add text within a collapsed section. 
+#### Comparison Table
 
-You can add an image or a code block, too.
-
-```ruby
-   puts "Hello World"
-```
+- superscript values represent the number of available overload functions .
+- With the ESP32 ESP32S2 AnalogWrite library, both `Servo.h` and `pwmWrite.h` have access to all methods. Choose **one** header only that best suits your application. Note that `Servo.h`uses a Servo class that translates method names to match the Servo Library for Arduino. Each header gives full access to the libraries features.
 
 </details>
 
