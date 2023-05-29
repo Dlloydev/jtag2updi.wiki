@@ -246,6 +246,8 @@ myservo.writeMicroseconds()
 
 - nothing
 
+</details>
+
 <details>
 
 <summary><h3>read()</h3></summary>
