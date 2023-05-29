@@ -50,7 +50,7 @@ Servo Easing is fully integrated into the servo write and attach functions. Only
 
 
 
-### Arduino core for the ESP32, ESP32-S2, ESP32-S3 and ESP32-C3
+#### Arduino core for the ESP32, ESP32-S2, ESP32-S3 and ESP32-C3
 
 Recommend using the [latest release](https://github.com/espressif/arduino-esp32), however this library works with release 2.0.7 or newer.
 
@@ -159,7 +159,7 @@ Frequency and resolution values are shared by each channel pair thats on the sam
 
 </details>
 
-## Reference (Servo.h)
+### Reference (Servo.h)
 
 
 
