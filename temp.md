@@ -2,7 +2,7 @@
 
 <details>
 
-<summary>Tips for collapsed sections</summary>
+<summary><h3>Tips for collapsed sections</h3></summary>
 
 ### You can add a header
 
