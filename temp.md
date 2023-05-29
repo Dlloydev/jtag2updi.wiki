@@ -17,15 +17,15 @@
 | -------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | Header   | Servo.h                                                      | Servo.h                                                      | pwmWrite.h                                                   |
 | Includes | ServoTimers.h                                                | pwmWrite.h                                                   | driver/ledc.h                                                |
-| Methods  | attach() <b><sup> 2</sup></b>                                | attach() **^10^**                                            | attachServo() **^10^**                                       |
-|          | write()                                                      | write() **^2^**                                              | writeServo() **^2^**                                         |
+| Methods  | attach()<sup> 2</sup>                                        | attach()<sup> 10</sup>                                       | attachServo()<sup> 10</sup>                                  |
+|          | write()                                                      | write()<sup> 2</sup>                                         | writeServo()<sup> 2</sup>                                    |
 |          | writeMicroseconds()                                          | writeMicroseconds()                                          | n/a                                                          |
 |          | read()                                                       | read()                                                       | read()                                                       |
 |          | attached()                                                   | attached()                                                   | attached()                                                   |
 |          | detach()                                                     | detach()                                                     | detach()                                                     |
 |          | attachedPin()                                                | attachedPin()                                                | attachedPin()                                                |
 |          | readMicroseconds()                                           | readMicroseconds()                                           | readMicroseconds()                                           |
-|          |                                                              | writePwm() **^4^**                                           | write() **^4^**                                              |
+|          |                                                              | writePwm()<sup> 4</sup>                                      | write()<sup> 4</sup>                                         |
 |          |                                                              | detached()                                                   | detached()                                                   |
 |          |                                                              | attachInvert()                                               | attachInvert()                                               |
 |          |                                                              | firstFreeCh()                                                | firstFreeCh()                                                |
